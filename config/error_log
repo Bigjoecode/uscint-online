@@ -1,0 +1,52 @@
+[27-Apr-2026 03:14:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/uscintco/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home1/uscintco/public_html/config/mail.php on line 16
+[27-Apr-2026 03:14:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/uscintco/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/uscintco/public_html/config/services.php on line 18
+[27-Apr-2026 03:14:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home1/uscintco/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/uscintco/public_html/config/database.php on line 18
+[09-Jun-2026 08:48:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/uscintco/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/uscintco/public_html/config/app.php on line 16
+[09-Jun-2026 08:48:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/uscintco/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/uscintco/public_html/config/mail.php on line 16
+[09-Jun-2026 08:48:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/uscintco/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/uscintco/public_html/config/services.php on line 18
+[09-Jun-2026 08:48:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/uscintco/public_html/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/uscintco/public_html/config/cache.php on line 18
+[09-Jun-2026 08:49:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/uscintco/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/uscintco/public_html/config/database.php on line 18
+[17-Sep-2026 14:01:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/uscintco/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/uscintco/public_html/config/mail.php on line 16
+[18-Sep-2026 01:47:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/uscintco/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/uscintco/public_html/config/mail.php on line 16
+[23-Sep-2026 03:39:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/uscintco/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/uscintco/public_html/config/mail.php on line 16
+[25-Sep-2026 05:06:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/uscintco/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/uscintco/public_html/config/mail.php on line 16
+[17-Oct-2026 04:40:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/uscintco/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/uscintco/public_html/config/database.php on line 18
