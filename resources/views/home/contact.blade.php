@@ -83,30 +83,6 @@
                 </div>
 
                 <div class="space-y-6">
-                    <!-- Phone -->
-                    <div class="flex items-start space-x-4">
-                        <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/30 rounded-xl flex items-center justify-center flex-shrink-0">
-                            <i class="fa-solid fa-phone text-primary-600 dark:text-primary-400"></i>
-                        </div>
-                        <div>
-                            <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Phone</h3>
-                            <p class="text-gray-600 dark:text-gray-300">1-800-BANKING</p>
-                            <p class="text-sm text-gray-500 dark:text-gray-400">Available 24/7</p>
-                        </div>
-                    </div>
-
-                    <!-- Email -->
-                    <div class="flex items-start space-x-4">
-                        <div class="w-12 h-12 bg-teal-100 dark:bg-teal-900/30 rounded-xl flex items-center justify-center flex-shrink-0">
-                            <i class="fa-solid fa-envelope text-teal-600 dark:text-teal-400"></i>
-                        </div>
-                        <div>
-                            <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Email</h3>
-                            <p class="text-gray-600 dark:text-gray-300">{{ $settings->contact_email }}</p>
-                            <p class="text-sm text-gray-500 dark:text-gray-400">Response within 24 hours</p>
-                        </div>
-                    </div>
-
                     <!-- Address -->
                     <div class="flex items-start space-x-4">
                         <div class="w-12 h-12 bg-purple-100 dark:bg-purple-900/30 rounded-xl flex items-center justify-center flex-shrink-0">
@@ -115,24 +91,23 @@
                         <div>
                             <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Visit Us</h3>
                             <p class="text-gray-600 dark:text-gray-300">
-                                123 Banking Street<br>
-                                Financial District<br>
-                                New York, NY 10001
+                                Esplanade de Pont-Rouge 9A<br>
+                                1212 Grand-Lancy (Geneva)<br>
+                                Switzerland
                             </p>
                         </div>
                     </div>
 
-                    <!-- Hours -->
+                    <!-- Contact Method -->
                     <div class="flex items-start space-x-4">
                         <div class="w-12 h-12 bg-orange-100 dark:bg-orange-900/30 rounded-xl flex items-center justify-center flex-shrink-0">
                             <i class="fa-solid fa-clock text-orange-600 dark:text-orange-400"></i>
                         </div>
                         <div>
-                            <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Banking Hours</h3>
+                            <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Contact Method</h3>
                             <p class="text-gray-600 dark:text-gray-300">
-                                Mon-Fri: 9AM-5PM<br>
-                                Sat: 9AM-1PM<br>
-                                Sun: Closed
+                                Use the contact form for account questions,<br>
+                                service inquiries, and reporting concerns.
                             </p>
                         </div>
                     </div>
@@ -142,18 +117,18 @@
     </div>
 </section>
 
-<!-- Map Section (Optional) -->
+<!-- Location Section -->
 <section class="py-16 bg-gray-50 dark:bg-gray-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-8">
-            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Find Our Locations</h2>
-            <p class="text-gray-600 dark:text-gray-300">Visit any of our convenient branch locations</p>
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Our Address</h2>
+            <p class="text-gray-600 dark:text-gray-300">Esplanade de Pont-Rouge 9A, 1212 Grand-Lancy (Geneva), Switzerland</p>
         </div>
         
         <div class="bg-gray-300 dark:bg-gray-700 rounded-2xl h-96 flex items-center justify-center">
             <div class="text-center">
                 <i class="fa-solid fa-map text-4xl text-gray-500 dark:text-gray-400 mb-4"></i>
-                <p class="text-gray-600 dark:text-gray-300">Interactive map would be integrated here</p>
+                <p class="text-gray-600 dark:text-gray-300">Please contact us before visiting.</p>
             </div>
         </div>
     </div>

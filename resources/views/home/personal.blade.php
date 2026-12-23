@@ -49,12 +49,12 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Checking Account</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Everyday banking made easy with no monthly fees and unlimited transactions.
+                    Review account features, fees, and transaction limits before opening.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300 mb-6">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>No monthly maintenance fee</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Free online and mobile banking</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Free debit card</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Monthly fees disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Online access terms disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Card fees and eligibility disclosed before opening</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Overdraft protection available</li>
                 </ul>
                 <a href="{{ route('register') }}" class="inline-flex items-center text-blue-600 dark:text-blue-400 font-semibold hover:text-blue-700 dark:hover:text-blue-300 transition-colors">
@@ -67,14 +67,14 @@
                 <div class="w-16 h-16 bg-green-100 dark:bg-green-900/30 rounded-2xl flex items-center justify-center mb-6">
                     <i class="fa-solid fa-piggy-bank text-2xl text-green-600 dark:text-green-400"></i>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">High-Yield Savings</h3>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Savings Account</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Grow your money with competitive interest rates and flexible access.
+                    Review interest terms, access rules, and account requirements before opening.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300 mb-6">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>2.50% APY interest rate</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>No minimum balance</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>FDIC insured up to $250K</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Interest terms disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Minimum balance requirements disclosed</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Eligibility and account terms reviewed before opening</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Mobile banking access</li>
                 </ul>
                 <a href="{{ route('register') }}" class="inline-flex items-center text-green-600 dark:text-green-400 font-semibold hover:text-green-700 dark:hover:text-green-300 transition-colors">
@@ -89,13 +89,13 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Money Market</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Higher interest rates with check-writing privileges and debit card access.
+                    Review interest terms, check-writing privileges, and debit card terms before opening.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300 mb-6">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>3.25% APY interest rate</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>$2,500 minimum balance</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Limited check writing</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Debit card included</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Interest terms disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Balance requirements disclosed</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Check-writing terms disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Debit card terms disclosed before opening</li>
                 </ul>
                 <a href="{{ route('register') }}" class="inline-flex items-center text-purple-600 dark:text-purple-400 font-semibold hover:text-purple-700 dark:hover:text-purple-300 transition-colors">
                     Open Account <i class="fa-solid fa-arrow-right ml-2"></i>
@@ -109,13 +109,13 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Certificate of Deposit</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Lock in guaranteed returns with our competitive CD rates and terms.
+                    Review certificate terms and conditions before choosing an account.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300 mb-6">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Up to 4.50% APY</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Terms from 3 months to 5 years</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>$1,000 minimum deposit</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Guaranteed rate of return</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Available terms disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Minimum deposit disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Withdrawal conditions disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>No return is guaranteed</li>
                 </ul>
                 <a href="{{ route('register') }}" class="inline-flex items-center text-orange-600 dark:text-orange-400 font-semibold hover:text-orange-700 dark:hover:text-orange-300 transition-colors">
                     Open Account <i class="fa-solid fa-arrow-right ml-2"></i>
@@ -129,13 +129,13 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">IRA Accounts</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Plan for retirement with traditional and Roth IRA options.
+                    Review retirement account eligibility and applicable tax rules with a qualified adviser.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300 mb-6">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Traditional and Roth options</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Tax advantages</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Investment options available</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Retirement planning tools</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Available account types disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Tax treatment should be reviewed with a qualified adviser</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Available options disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Account terms disclosed before opening</li>
                 </ul>
                 <a href="{{ route('register') }}" class="inline-flex items-center text-teal-600 dark:text-teal-400 font-semibold hover:text-teal-700 dark:hover:text-teal-300 transition-colors">
                     Open Account <i class="fa-solid fa-arrow-right ml-2"></i>
@@ -153,7 +153,7 @@
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300 mb-6">
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Ages 13-17 eligible</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>No monthly fees</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Monthly fees disclosed before opening</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Financial education resources</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Parent/guardian oversight</li>
                 </ul>
@@ -191,7 +191,7 @@
                     <i class="fa-solid fa-laptop text-2xl text-primary-600 dark:text-primary-400"></i>
                 </div>
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Online Banking</h3>
-                <p class="text-gray-600 dark:text-gray-300">Secure web portal for all your banking needs</p>
+                <p class="text-gray-600 dark:text-gray-300">Online account access through the official website</p>
             </div>
 
             <div class="text-center">

@@ -131,7 +131,7 @@
                                     x-transition:leave-end="opacity-0 transform -translate-y-2"
                                     class="px-6 pb-4 text-muted-foreground dark:text-gray-300"
                                 >
-                                    <p>{{ $settings->site_name }} - Professional team of cryptocurrency industry developers. The main advantage of the company is a unique trading bot that makes a profit at the stage of growth and market decline.</p>
+                                    <p>{{ $settings->site_name }} provides online account access and related website services. No trading result or profit is guaranteed.</p>
                                 </div>
                             </div>
                             
@@ -141,7 +141,7 @@
                                     @click="openQuestion === 2 ? openQuestion = null : openQuestion = 2" 
                                     class="flex justify-between items-center w-full px-6 py-4 text-left bg-card dark:bg-gray-800 hover:bg-muted/30 dark:hover:bg-gray-700 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-800"
                                 >
-                                    <span class="font-medium text-foreground dark:text-white">IS {{ $settings->site_name }} the OFFICIALLY REGISTERED COMPANY?</span>
+                                    <span class="font-medium text-foreground dark:text-white">HOW CAN I VERIFY REGISTRATION OR LICENSE INFORMATION?</span>
                                     <i 
                                         class="fa-solid fa-chevron-down h-5 w-5 text-muted-foreground dark:text-gray-400 transition-transform duration-200"
                                         :class="{'transform rotate-180': openQuestion === 2}"
@@ -157,7 +157,7 @@
                                     x-transition:leave-end="opacity-0 transform -translate-y-2"
                                     class="px-6 pb-4 text-muted-foreground dark:text-gray-300"
                                 >
-                                    <p>Yes, we are legally binding and officially registered in the UK under the company registration number #08683932</p>
+                                    <p>Registration and regulatory status can change. Review the legal information and verify any registration or license directly with the relevant authority before using a financial service.</p>
                                 </div>
                             </div>
                             
@@ -251,7 +251,7 @@
                                     x-transition:leave-end="opacity-0 transform -translate-y-2"
                                     class="px-6 pb-4 text-muted-foreground dark:text-gray-300"
                                 >
-                                    <p>Please note that we do not require your personal information. To work with our platform, you need to specify your login, your email, come up with a password, and also specify the wallet number to which funds will be withdrawn from the platform.</p>
+                                    <p>Account registration may require identity and contact information. Do not provide sensitive information unless the request is necessary, clearly explained, and made through the official website.</p>
                                 </div>
                             </div>
                             
@@ -277,7 +277,7 @@
                                     x-transition:leave-end="opacity-0 transform -translate-y-2"
                                     class="px-6 pb-4 text-muted-foreground dark:text-gray-300"
                                 >
-                                    <p>Opening an account is absolutely free. We do not charge you any hidden fees or service charges. The commission on operations and additional costs is included in the company's profits from the profits from the development of cryptocurrency robots.</p>
+                                    <p>Account and transaction fees vary by service. Review all terms, charges, and eligibility requirements before submitting an application or transaction.</p>
                                 </div>
                             </div>
                             
@@ -321,7 +321,7 @@
                                     x-transition:leave-end="opacity-0 transform -translate-y-2"
                                     class="px-6 pb-4 text-muted-foreground dark:text-gray-300"
                                 >
-                                    <p>Users have the opportunity to earn in two ways: by opening a deposit for the chosen investment plan, as well as by receiving partner rewards for attracting new members.</p>
+                                    <p>Any account feature or return is subject to its published terms. No investment, deposit, or referral activity should be presented as guaranteed income.</p>
                                 </div>
                             </div>
                             
@@ -365,7 +365,7 @@
                                     x-transition:leave-end="opacity-0 transform -translate-y-2"
                                     class="px-6 pb-4 text-muted-foreground dark:text-gray-300"
                                 >
-                                    <p>Interest on deposits is accrued in accordance with the terms of the investment plan. The countdown starts from the moment you open a deposit in the system.</p>
+                                    <p>Interest or other account benefits, when available, are determined by the terms displayed for that specific account. Review the terms before opening or funding it.</p>
                                 </div>
                             </div>
                             
@@ -409,7 +409,7 @@
                                     x-transition:leave-end="opacity-0 transform -translate-y-2"
                                     class="px-6 pb-4 text-muted-foreground dark:text-gray-300"
                                 >
-                                    <p>We offer an affiliate program for additional income for our investors. Anyone can take part in the development of the company by inviting new members and receiving a generous reward for this.</p>
+                                    <p>No referral or affiliate reward is advertised here. Be cautious of any third party promising income or rewards for recruiting others.</p>
                                 </div>
                             </div>
                             
@@ -453,7 +453,7 @@
                                     x-transition:leave-end="opacity-0 transform -translate-y-2"
                                     class="px-6 pb-4 text-muted-foreground dark:text-gray-300"
                                 >
-                                    <p>You can use monitoring with trusted exchange offices - bestchange. Choose the exchanger with the best rate and follow the instructions.</p>
+                                    <p>Do not rely on third-party exchange recommendations. Verify an exchanger independently, review its terms, and never share account credentials or send funds to an unverified recipient.</p>
                                 </div>
                             </div>
                             

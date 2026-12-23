@@ -25,7 +25,7 @@
     <script type="application/ld+json">
         @json([
             '@context' => 'https://schema.org',
-            '@type' => 'FinancialService',
+            '@type' => 'Organization',
             'name' => $settings->site_name,
             'description' => $settings->description ?? 'Secure international banking services for personal and business clients.',
             'url' => url('/'),
@@ -576,25 +576,6 @@
                         <span class="block">{{ $settings->address ?? 'Esplanade de Pont-Rouge 9A, 1212 Grand-Lancy (Geneva), Switzerland' }}</span>
                     </address>
                     
-                    <!-- Enhanced Social Links -->
-                    <div class="flex space-x-3">
-                        <a href="#" class="group relative w-10 h-10 bg-gradient-to-br from-primary-600 to-primary-700 hover:from-blue-600 hover:to-blue-700 rounded-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 hover:-translate-y-1 shadow-lg hover:shadow-xl">
-                            <i class="fa-brands fa-facebook-f text-sm group-hover:scale-110 transition-transform duration-300"></i>
-                            <div class="absolute inset-0 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </a>
-                        <a href="#" class="group relative w-10 h-10 bg-gradient-to-br from-primary-600 to-primary-700 hover:from-sky-500 hover:to-sky-600 rounded-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 hover:-translate-y-1 shadow-lg hover:shadow-xl">
-                            <i class="fa-brands fa-twitter text-sm group-hover:scale-110 transition-transform duration-300"></i>
-                            <div class="absolute inset-0 bg-gradient-to-br from-sky-400 to-sky-500 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </a>
-                        <a href="#" class="group relative w-10 h-10 bg-gradient-to-br from-primary-600 to-primary-700 hover:from-blue-700 hover:to-blue-800 rounded-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 hover:-translate-y-1 shadow-lg hover:shadow-xl">
-                            <i class="fa-brands fa-linkedin-in text-sm group-hover:scale-110 transition-transform duration-300"></i>
-                            <div class="absolute inset-0 bg-gradient-to-br from-blue-600 to-blue-700 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </a>
-                        <a href="#" class="group relative w-10 h-10 bg-gradient-to-br from-primary-600 to-primary-700 hover:from-pink-600 hover:to-pink-700 rounded-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 hover:-translate-y-1 shadow-lg hover:shadow-xl">
-                            <i class="fa-brands fa-instagram text-sm group-hover:scale-110 transition-transform duration-300"></i>
-                            <div class="absolute inset-0 bg-gradient-to-br from-pink-500 to-pink-600 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                        </a>
-                    </div>
                 </div>
 
                 <!-- Quick Links with modern styling -->
@@ -688,7 +669,7 @@
                             <span>Secure Banking</span>
                             <span class="text-primary-400">•</span>
                             <i class="fa-solid fa-lock text-blue-400"></i>
-                            <span>256-bit SSL</span>
+                            <span>Privacy Protected</span>
                         </div>
                     </div>
                     <div class="flex flex-wrap justify-center lg:justify-end space-x-6">

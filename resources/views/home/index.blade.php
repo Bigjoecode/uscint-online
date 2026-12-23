@@ -73,17 +73,6 @@
                     </a>
                 </div>
                 
-                <!-- Mobile Stats -->
-                <div class="lg:hidden grid grid-cols-2 gap-4 pt-6 border-t border-white/20">
-                    <div class="text-center">
-                        <p class="text-xl font-bold text-white">50K+</p>
-                        <p class="text-xs text-primary-100">Happy Customers</p>
-                    </div>
-                    <div class="text-center">
-                        <p class="text-xl font-bold text-white">$2.5B+</p>
-                        <p class="text-xs text-primary-100">Assets Managed</p>
-                    </div>
-                </div>
             </div>
         </div>
     </div>
@@ -92,12 +81,13 @@
     <div class="hidden lg:block absolute bottom-0 left-0 right-0 z-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-3 gap-4 pb-8">
-                <!-- Routing Number Card -->
+                <!-- Office Location Card -->
                 <div class="bg-primary-600 hover:bg-primary-700 transition-all duration-300 rounded-2xl p-6 text-white shadow-2xl hover:shadow-primary-600/30 hover:-translate-y-2 group">
                     <div class="flex items-center justify-between">
                         <div>
-                            <p class="text-primary-100 text-sm font-medium mb-1">ROUTING #</p>
-                            <p class="text-2xl font-bold">251480576</p>
+                            <p class="text-primary-100 text-sm font-medium mb-1">OFFICE LOCATION</p>
+                            <p class="text-lg font-bold">Grand-Lancy, Geneva</p>
+                            <p class="text-sm text-primary-100">Switzerland</p>
                         </div>
                         <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
                             <i class="fa-solid fa-university text-xl"></i>
@@ -105,13 +95,13 @@
                     </div>
                 </div>
                 
-                <!-- Branch Hours Card -->
+                <!-- Digital Banking Card -->
                 <div class="bg-teal-500 hover:bg-teal-600 transition-all duration-300 rounded-2xl p-6 text-white shadow-2xl hover:shadow-teal-500/30 hover:-translate-y-2 group">
                     <div class="flex items-center justify-between">
                         <div>
-                            <p class="text-teal-100 text-sm font-medium mb-1">BRANCH HOURS</p>
-                            <p class="text-lg font-bold">Mon-Fri: 9AM-5PM</p>
-                            <p class="text-sm text-teal-100">Sat: 9AM-1PM</p>
+                            <p class="text-teal-100 text-sm font-medium mb-1">DIGITAL BANKING</p>
+                            <p class="text-lg font-bold">Online Account Access</p>
+                            <p class="text-sm text-teal-100">Secure sign-in available</p>
                         </div>
                         <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
                             <i class="fa-solid fa-clock text-xl"></i>
@@ -123,9 +113,9 @@
                 <div class="bg-purple-600 hover:bg-purple-700 transition-all duration-300 rounded-2xl p-6 text-white shadow-2xl hover:shadow-purple-600/30 hover:-translate-y-2 group">
                     <div class="flex items-center justify-between">
                         <div>
-                            <p class="text-purple-100 text-sm font-medium mb-1">24/7 SUPPORT</p>
-                            <p class="text-lg font-bold">1-800-BANKING</p>
-                            <p class="text-sm text-purple-100">Always here to help</p>
+                            <p class="text-purple-100 text-sm font-medium mb-1">CONTACT</p>
+                            <p class="text-lg font-bold">Send Us a Message</p>
+                            <p class="text-sm text-purple-100">Use our contact form</p>
                         </div>
                         <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
                             <i class="fa-solid fa-phone text-xl"></i>
@@ -157,13 +147,13 @@
         <div class="text-center mb-12 lg:mb-16">
             <div class="inline-flex items-center px-4 py-2 bg-gradient-to-r from-primary-100 to-primary-200 dark:from-primary-900/50 dark:to-primary-800/50 text-primary-700 dark:text-primary-300 rounded-full text-sm font-semibold mb-4 shadow-lg backdrop-blur-sm border border-primary-200/50 dark:border-primary-700/50">
                 <i class="fa-solid fa-chart-line mr-2 animate-pulse"></i>
-                {{ $settings->site_name }} Rates
+                Account Information
             </div>
             <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-gray-900 via-primary-800 to-gray-900 dark:from-white dark:via-primary-300 dark:to-white bg-clip-text text-transparent mb-4">
-                {{ $settings->site_name }} Member Care
+                Review Terms Before Applying
             </h2>
             <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-                Discover competitive rates designed to help your money grow faster
+                Account features, fees, and eligibility are disclosed during the application process.
             </p>
         </div>
 
@@ -179,8 +169,8 @@
                         <i class="fa-solid fa-piggy-bank text-xl text-primary-600 dark:text-primary-400"></i>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl lg:text-4xl font-bold bg-gradient-to-r from-primary-600 to-blue-600 dark:from-primary-400 dark:to-blue-400 bg-clip-text text-transparent mb-2">3.75%</div>
-                        <div class="text-sm text-gray-500 dark:text-gray-400 mb-3 font-medium">APY*</div>
+                        <div class="text-3xl lg:text-4xl font-bold bg-gradient-to-r from-primary-600 to-blue-600 dark:from-primary-400 dark:to-blue-400 bg-clip-text text-transparent mb-2">Review</div>
+                        <div class="text-sm text-gray-500 dark:text-gray-400 mb-3 font-medium">ACCOUNT TERMS</div>
                         <div class="font-bold text-gray-900 dark:text-white mb-2 text-sm">HIGH YIELD SAVINGS</div>
                         <div class="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">High Yield Savings Rate</div>
                     </div>
@@ -203,8 +193,8 @@
                         <i class="fa-solid fa-certificate text-xl text-teal-600 dark:text-teal-400"></i>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl lg:text-4xl font-bold bg-gradient-to-r from-teal-600 to-green-600 dark:from-teal-400 dark:to-green-400 bg-clip-text text-transparent mb-2">3.65%</div>
-                        <div class="text-sm text-gray-500 dark:text-gray-400 mb-3 font-medium">APY*</div>
+                        <div class="text-3xl lg:text-4xl font-bold bg-gradient-to-r from-teal-600 to-green-600 dark:from-teal-400 dark:to-green-400 bg-clip-text text-transparent mb-2">Review</div>
+                        <div class="text-sm text-gray-500 dark:text-gray-400 mb-3 font-medium">ACCOUNT TERMS</div>
                         <div class="font-bold text-gray-900 dark:text-white mb-2 text-sm">18 MONTH CERTIFICATE</div>
                         <div class="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">{{ $settings->site_name }} Certificate Rates</div>
                     </div>
@@ -227,8 +217,8 @@
                         <i class="fa-solid fa-credit-card text-xl text-purple-600 dark:text-purple-400"></i>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl lg:text-4xl font-bold bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-400 dark:to-pink-400 bg-clip-text text-transparent mb-2">4.00%</div>
-                        <div class="text-sm text-gray-500 dark:text-gray-400 mb-3 font-medium">APR*</div>
+                        <div class="text-3xl lg:text-4xl font-bold bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-400 dark:to-pink-400 bg-clip-text text-transparent mb-2">Review</div>
+                        <div class="text-sm text-gray-500 dark:text-gray-400 mb-3 font-medium">ACCOUNT TERMS</div>
                         <div class="font-bold text-gray-900 dark:text-white mb-2 text-sm">CREDIT CARDS</div>
                         <div class="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">{{ $settings->site_name }} Credit Card Rates</div>
                     </div>
@@ -251,8 +241,8 @@
                         <i class="fa-solid fa-hand-holding-dollar text-xl text-orange-600 dark:text-orange-400"></i>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl lg:text-4xl font-bold bg-gradient-to-r from-orange-600 to-red-600 dark:from-orange-400 dark:to-red-400 bg-clip-text text-transparent mb-2">15.49%</div>
-                        <div class="text-sm text-gray-500 dark:text-gray-400 mb-3 font-medium">APR*</div>
+                        <div class="text-3xl lg:text-4xl font-bold bg-gradient-to-r from-orange-600 to-red-600 dark:from-orange-400 dark:to-red-400 bg-clip-text text-transparent mb-2">Review</div>
+                        <div class="text-sm text-gray-500 dark:text-gray-400 mb-3 font-medium">ACCOUNT TERMS</div>
                         <div class="font-bold text-gray-900 dark:text-white mb-2 text-sm">LOANS</div>
                         <div class="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">{{ $settings->site_name }} Standard Loan Rates</div>
                     </div>
@@ -271,7 +261,7 @@
             <div class="inline-flex items-center px-4 py-2 bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm rounded-full shadow-lg border border-gray-200/50 dark:border-gray-700/50">
                 <i class="fa-solid fa-info-circle text-primary-600 dark:text-primary-400 mr-2"></i>
                 <p class="text-sm text-gray-600 dark:text-gray-300 font-medium">
-                    *Annual Percentage Yield. Rates subject to change. Terms and conditions apply.
+                    Fees, rates, eligibility, and terms vary by account and must be reviewed before applying.
                 </p>
             </div>
         </div>
@@ -310,7 +300,7 @@
                     <i class="fa-solid fa-university text-2xl text-white group-hover:text-primary-100"></i>
                 </div>
                 <h3 class="text-xl font-bold text-white mb-3 group-hover:text-primary-100 transition-colors">Deposit Accounts</h3>
-                <p class="text-primary-100 leading-relaxed group-hover:text-white/90 transition-colors">Secure your money with our high-yield savings and checking accounts designed for growth.</p>
+                <p class="text-primary-100 leading-relaxed group-hover:text-white/90 transition-colors">Review account options, fees, and eligibility before choosing a savings or checking product.</p>
                 <div class="mt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <div class="w-12 h-0.5 bg-gradient-to-r from-transparent via-white/50 to-transparent mx-auto"></div>
                 </div>
@@ -322,7 +312,7 @@
                     <i class="fa-solid fa-credit-card text-2xl text-white group-hover:text-primary-100"></i>
                 </div>
                 <h3 class="text-xl font-bold text-white mb-3 group-hover:text-primary-100 transition-colors">Credit Cards</h3>
-                <p class="text-primary-100 leading-relaxed group-hover:text-white/90 transition-colors">Find the perfect credit card for your lifestyle and spending habits with competitive rates.</p>
+                <p class="text-primary-100 leading-relaxed group-hover:text-white/90 transition-colors">Review card features, fees, limits, and eligibility before applying.</p>
                 <div class="mt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <div class="w-12 h-0.5 bg-gradient-to-r from-transparent via-white/50 to-transparent mx-auto"></div>
                 </div>
@@ -334,7 +324,7 @@
                     <i class="fa-solid fa-home text-2xl text-white group-hover:text-primary-100"></i>
                 </div>
                 <h3 class="text-xl font-bold text-white mb-3 group-hover:text-primary-100 transition-colors">Loans</h3>
-                <p class="text-primary-100 leading-relaxed group-hover:text-white/90 transition-colors">Get competitive rates on personal, auto, and home loans tailored to your financial goals.</p>
+                <p class="text-primary-100 leading-relaxed group-hover:text-white/90 transition-colors">Review loan terms, repayment obligations, and eligibility before applying.</p>
                 <div class="mt-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <div class="w-12 h-0.5 bg-gradient-to-r from-transparent via-white/50 to-transparent mx-auto"></div>
                 </div>
@@ -469,7 +459,7 @@
                 </h2>
                 
                 <p class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-                    {{ $settings->site_name }} is a full-service credit union built on the foundation of providing our members with every step of their financial journey. We're committed to helping our members achieve their financial goals through personalized service and competitive rates.
+                    {{ $settings->site_name }} provides an online platform for account access and international banking services. We focus on clear information, responsible account management, and straightforward digital support.
                 </p>
                 
                 <div class="space-y-4">
@@ -478,8 +468,8 @@
                             <i class="fa-solid fa-chart-line text-primary-600 dark:text-primary-400"></i>
                         </div>
                         <div>
-                            <h4 class="font-bold text-gray-900 dark:text-white mb-1">Competitive Rates</h4>
-                            <p class="text-gray-600 dark:text-gray-300">Better rates on savings, loans, and credit cards designed to maximize your financial growth.</p>
+                            <h4 class="font-bold text-gray-900 dark:text-white mb-1">Clear Information</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Account terms, fees, and service conditions should be reviewed before you use any feature.</p>
                         </div>
                     </div>
                     
@@ -488,8 +478,8 @@
                             <i class="fa-solid fa-users text-teal-600 dark:text-teal-400"></i>
                         </div>
                         <div>
-                            <h4 class="font-bold text-gray-900 dark:text-white mb-1">Member-Focused</h4>
-                            <p class="text-gray-600 dark:text-gray-300">We're owned by our members, not shareholders. Your success is our priority.</p>
+                            <h4 class="font-bold text-gray-900 dark:text-white mb-1">Account-Focused</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Tools are designed to help users understand and manage their account activity.</p>
                         </div>
                     </div>
                     
@@ -498,8 +488,8 @@
                             <i class="fa-solid fa-heart text-purple-600 dark:text-purple-400"></i>
                         </div>
                         <div>
-                            <h4 class="font-bold text-gray-900 dark:text-white mb-1">Community Committed</h4>
-                            <p class="text-gray-600 dark:text-gray-300">Supporting local communities and causes that matter to our members.</p>
+                            <h4 class="font-bold text-gray-900 dark:text-white mb-1">Responsible Support</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Use the contact form for questions, account assistance, and reporting concerns.</p>
                         </div>
                     </div>
                 </div>
@@ -748,89 +738,6 @@
     </div>
 </section>
 
-<!-- Testimonials Section -->
-<section class="py-12 lg:py-16 bg-white dark:bg-gray-900">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-8">
-            <h2 class="text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white mb-3">Hear From Our Customers</h2>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-6">
-            <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-6 text-center">
-                <div class="flex justify-center mb-3">
-                    <div class="flex space-x-1">
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                    </div>
-                </div>
-                <p class="text-gray-600 dark:text-gray-300 mb-4 italic text-sm">
-                    "I am impressed with the customer service and speed of payout."
-                </p>
-                <div class="flex items-center justify-center">
-                    <div class="w-10 h-10 bg-primary-100 dark:bg-primary-900/30 rounded-full flex items-center justify-center mr-3">
-                        <i class="fa-solid fa-user text-primary-600 dark:text-primary-400"></i>
-                    </div>
-                    <div class="text-left">
-                        <div class="font-semibold text-gray-900 dark:text-white text-sm">Sarah Morris</div>
-                        <div class="text-xs text-gray-500 dark:text-gray-400">Verified Customer</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-6 text-center">
-                <div class="flex justify-center mb-3">
-                    <div class="flex space-x-1">
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                    </div>
-                </div>
-                <p class="text-gray-600 dark:text-gray-300 mb-4 italic text-sm">
-                    "Excellent service and competitive rates. Highly recommended!"
-                </p>
-                <div class="flex items-center justify-center">
-                    <div class="w-10 h-10 bg-primary-100 dark:bg-primary-900/30 rounded-full flex items-center justify-center mr-3">
-                        <i class="fa-solid fa-user text-primary-600 dark:text-primary-400"></i>
-                    </div>
-                    <div class="text-left">
-                        <div class="font-semibold text-gray-900 dark:text-white text-sm">John Davis</div>
-                        <div class="text-xs text-gray-500 dark:text-gray-400">Business Owner</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-6 text-center">
-                <div class="flex justify-center mb-3">
-                    <div class="flex space-x-1">
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                        <i class="fa-solid fa-star text-yellow-400"></i>
-                    </div>
-                </div>
-                <p class="text-gray-600 dark:text-gray-300 mb-4 italic text-sm">
-                    "The mobile app is fantastic and customer support is top-notch."
-                </p>
-                <div class="flex items-center justify-center">
-                    <div class="w-10 h-10 bg-primary-100 dark:bg-primary-900/30 rounded-full flex items-center justify-center mr-3">
-                        <i class="fa-solid fa-user text-primary-600 dark:text-primary-400"></i>
-                    </div>
-                    <div class="text-left">
-                        <div class="font-semibold text-gray-900 dark:text-white text-sm">Emily Johnson</div>
-                        <div class="text-xs text-gray-500 dark:text-gray-400">Personal Banking</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- Contact Section -->
 <section class="py-12 lg:py-16 bg-primary-50 dark:bg-gray-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -838,36 +745,23 @@
             <!-- Contact Info -->
             <div class="text-center lg:text-left">
                 <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/30 rounded-xl flex items-center justify-center mx-auto lg:mx-0 mb-3">
-                    <i class="fa-solid fa-clock text-lg text-primary-600 dark:text-primary-400"></i>
-                </div>
-                <h3 class="font-bold text-gray-900 dark:text-white mb-2 text-sm">Banking Hours</h3>
-                <p class="text-gray-600 dark:text-gray-300 text-xs">
-                    Mon-Fri: 9AM-5PM<br>
-                    Sat: 9AM-1PM<br>
-                    Sun: Closed
-                </p>
-            </div>
-
-            <div class="text-center lg:text-left">
-                <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/30 rounded-xl flex items-center justify-center mx-auto lg:mx-0 mb-3">
-                    <i class="fa-solid fa-phone text-lg text-primary-600 dark:text-primary-400"></i>
-                </div>
-                <h3 class="font-bold text-gray-900 dark:text-white mb-2 text-sm">Phone Banking</h3>
-                <p class="text-gray-600 dark:text-gray-300 text-xs">
-                    Available 24/7<br>
-                    Call: 1-800-BANKING<br>
-                    International: +1-555-0123
-                </p>
-            </div>
-
-            <div class="text-center lg:text-left">
-                <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/30 rounded-xl flex items-center justify-center mx-auto lg:mx-0 mb-3">
                     <i class="fa-solid fa-envelope text-lg text-primary-600 dark:text-primary-400"></i>
                 </div>
-                <h3 class="font-bold text-gray-900 dark:text-white mb-2 text-sm">Email Support</h3>
+                <h3 class="font-bold text-gray-900 dark:text-white mb-2 text-sm">Contact Us</h3>
                 <p class="text-gray-600 dark:text-gray-300 text-xs">
-                    Response within 24hrs<br>
-                    {{ $settings->contact_email }}
+                    Use the contact form for account questions,<br>
+                    service inquiries, and concerns.
+                </p>
+            </div>
+
+            <div class="text-center lg:text-left">
+                <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/30 rounded-xl flex items-center justify-center mx-auto lg:mx-0 mb-3">
+                    <i class="fa-solid fa-user-shield text-lg text-primary-600 dark:text-primary-400"></i>
+                </div>
+                <h3 class="font-bold text-gray-900 dark:text-white mb-2 text-sm">Account Access</h3>
+                <p class="text-gray-600 dark:text-gray-300 text-xs">
+                    Sign in through the official website<br>
+                    and protect your credentials.
                 </p>
             </div>
 
@@ -877,9 +771,9 @@
                 </div>
                 <h3 class="font-bold text-gray-900 dark:text-white mb-2 text-sm">Visit Us</h3>
                 <p class="text-gray-600 dark:text-gray-300 text-xs">
-                    123 Banking Street<br>
-                    Financial District<br>
-                    New York, NY 10001
+                    Esplanade de Pont-Rouge 9A<br>
+                    1212 Grand-Lancy (Geneva)<br>
+                    Switzerland
                 </p>
             </div>
         </div>

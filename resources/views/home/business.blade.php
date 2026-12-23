@@ -49,11 +49,11 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Business Checking</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Flexible checking accounts with low fees and high transaction limits.
+                    Business account features and transaction limits are disclosed before opening.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>No monthly maintenance fees</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Unlimited transactions</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Monthly fees disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Transaction limits disclosed before opening</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Online banking included</li>
                 </ul>
             </div>
@@ -65,12 +65,12 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Business Savings</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Competitive interest rates to help your business funds grow.
+                    Interest terms are disclosed for each applicable account.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>High-yield interest rates</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>No minimum balance</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>FDIC insured</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Interest terms disclosed before opening</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Minimum balance requirements disclosed</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Terms and eligibility reviewed before opening</li>
                 </ul>
             </div>
 
@@ -81,12 +81,12 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Business Loans</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Flexible financing solutions for expansion, equipment, and working capital.
+                    Financing options, eligibility, and repayment obligations should be reviewed before applying.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Competitive rates</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Quick approval process</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Flexible terms</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Rates and fees disclosed before signing</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Approval is subject to eligibility</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Repayment terms disclosed before signing</li>
                 </ul>
             </div>
 
@@ -97,11 +97,11 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Merchant Services</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Accept payments anywhere with our secure payment processing solutions.
+                    Review payment processing features, fees, and account eligibility before use.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Multiple payment methods</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Secure transactions</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Transaction controls disclosed before use</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Real-time reporting</li>
                 </ul>
             </div>
@@ -129,10 +129,10 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Business Credit Cards</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Build business credit while earning rewards on everyday purchases.
+                    Review card rewards, fees, and eligibility before applying.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Cashback rewards</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Rewards terms disclosed before applying</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Expense tracking</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Employee cards</li>
                 </ul>

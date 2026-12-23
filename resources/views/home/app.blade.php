@@ -24,21 +24,14 @@
                     Banking Made Mobile
                 </h1>
                 <p class="text-xl text-gray-300 mb-8">
-                    Take control of your finances with our award-winning mobile banking app. Available for iOS and Android.
+                    Access your account through a responsive website designed for desktop and mobile browsers.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="#" class="inline-flex items-center px-6 py-3 bg-black text-white rounded-xl hover:bg-gray-800 transition-colors">
-                        <i class="fa-brands fa-apple text-2xl mr-3"></i>
+                    <a href="{{ route('login') }}" class="inline-flex items-center px-6 py-3 bg-black text-white rounded-xl hover:bg-gray-800 transition-colors">
+                        <i class="fa-solid fa-right-to-bracket text-2xl mr-3"></i>
                         <div class="text-left">
-                            <div class="text-xs">Download on the</div>
-                            <div class="font-semibold">App Store</div>
-                        </div>
-                    </a>
-                    <a href="#" class="inline-flex items-center px-6 py-3 bg-black text-white rounded-xl hover:bg-gray-800 transition-colors">
-                        <i class="fa-brands fa-google-play text-2xl mr-3"></i>
-                        <div class="text-left">
-                            <div class="text-xs">Get it on</div>
-                            <div class="font-semibold">Google Play</div>
+                            <div class="text-xs">Access your</div>
+                            <div class="font-semibold">Online Account</div>
                         </div>
                     </a>
                 </div>
@@ -128,7 +121,7 @@
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Photo check deposit</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Instant availability</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Deposit limits up to $10K</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Deposit limits disclosed by account type</li>
                 </ul>
             </div>
 
@@ -185,7 +178,7 @@
                     <i class="fa-solid fa-fingerprint text-2xl text-primary-600 dark:text-primary-400"></i>
                 </div>
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Biometric Login</h3>
-                <p class="text-gray-600 dark:text-gray-300">Secure access with fingerprint and face recognition</p>
+                <p class="text-gray-600 dark:text-gray-300">Protect credentials and use device security controls where available</p>
             </div>
 
             <div class="text-center">
@@ -209,7 +202,7 @@
                     <i class="fa-solid fa-user-shield text-2xl text-primary-600 dark:text-primary-400"></i>
                 </div>
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Fraud Protection</h3>
-                <p class="text-gray-600 dark:text-gray-300">24/7 monitoring and zero liability guarantee</p>
+                <p class="text-gray-600 dark:text-gray-300">Account activity should be reviewed regularly and concerns reported promptly</p>
             </div>
         </div>
     </div>
@@ -259,24 +252,17 @@
 <section class="py-16 bg-primary-600 dark:bg-primary-700">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 class="text-3xl lg:text-4xl font-bold text-white mb-4">
-            Download Our App Today
+            Access Your Account Online
         </h2>
         <p class="text-xl text-primary-100 mb-8">
-            Join millions of satisfied customers who bank with confidence using our mobile app
+            Use the official website to sign in from your desktop or mobile browser.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="#" class="inline-flex items-center px-8 py-4 bg-black text-white rounded-2xl hover:bg-gray-800 transition-colors shadow-lg">
-                <i class="fa-brands fa-apple text-3xl mr-4"></i>
+            <a href="{{ route('login') }}" class="inline-flex items-center px-8 py-4 bg-black text-white rounded-2xl hover:bg-gray-800 transition-colors shadow-lg">
+                <i class="fa-solid fa-right-to-bracket text-3xl mr-4"></i>
                 <div class="text-left">
-                    <div class="text-sm">Download on the</div>
-                    <div class="text-lg font-semibold">App Store</div>
-                </div>
-            </a>
-            <a href="#" class="inline-flex items-center px-8 py-4 bg-black text-white rounded-2xl hover:bg-gray-800 transition-colors shadow-lg">
-                <i class="fa-brands fa-google-play text-3xl mr-4"></i>
-                <div class="text-left">
-                    <div class="text-sm">Get it on</div>
-                    <div class="text-lg font-semibold">Google Play</div>
+                    <div class="text-sm">Sign in through the</div>
+                    <div class="text-lg font-semibold">Official Website</div>
                 </div>
             </a>
         </div>

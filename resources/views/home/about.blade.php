@@ -24,7 +24,7 @@
                 About {{ $settings->site_name }}
             </h1>
             <p class="text-xl text-gray-300 max-w-3xl mx-auto">
-                Trusted banking partner committed to your financial success since our founding
+                A clear, responsible approach to international online banking
             </p>
         </div>
     </div>
@@ -39,10 +39,10 @@
                     Our Mission
                 </h2>
                 <p class="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                    At {{ $settings->site_name }}, we're dedicated to empowering individuals, families, and businesses to achieve their financial goals through innovative banking solutions, personalized service, and unwavering commitment to excellence.
+                    {{ $settings->site_name }} provides an online platform for account access and international banking services. We aim to present account information clearly and support users with straightforward digital tools.
                 </p>
                 <p class="text-lg text-gray-600 dark:text-gray-300">
-                    We believe that banking should be simple, secure, and accessible to everyone, which is why we continuously invest in technology and training to deliver the best possible experience for our customers.
+                    We believe account information should be easy to understand, account activity should be transparent, and users should have a clear way to ask questions or report concerns.
                 </p>
             </div>
             <div class="relative">
@@ -52,8 +52,8 @@
                          class="w-full h-full object-cover">
                 </div>
                 <div class="absolute -bottom-6 -right-6 bg-primary-600 text-white p-6 rounded-2xl shadow-xl">
-                    <div class="text-2xl font-bold">50K+</div>
-                    <div class="text-sm">Happy Customers</div>
+                    <div class="text-lg font-bold">Geneva, Switzerland</div>
+                    <div class="text-sm">Esplanade de Pont-Rouge 9A</div>
                 </div>
             </div>
         </div>
@@ -77,133 +77,32 @@
                 <div class="w-16 h-16 bg-primary-100 dark:bg-primary-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                     <i class="fa-solid fa-shield-halved text-2xl text-primary-600 dark:text-primary-400"></i>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Trust & Security</h3>
-                <p class="text-gray-600 dark:text-gray-300">Your financial security is our top priority with industry-leading protection measures.</p>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Transparency</h3>
+                <p class="text-gray-600 dark:text-gray-300">We present account terms and service information clearly so users can make informed decisions.</p>
             </div>
 
             <div class="text-center group">
                 <div class="w-16 h-16 bg-teal-100 dark:bg-teal-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                     <i class="fa-solid fa-lightbulb text-2xl text-teal-600 dark:text-teal-400"></i>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Innovation</h3>
-                <p class="text-gray-600 dark:text-gray-300">We embrace cutting-edge technology to deliver modern banking solutions.</p>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Responsible Use</h3>
+                <p class="text-gray-600 dark:text-gray-300">Account security and responsible use are shared responsibilities between the platform and its users.</p>
             </div>
 
             <div class="text-center group">
                 <div class="w-16 h-16 bg-purple-100 dark:bg-purple-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                     <i class="fa-solid fa-heart text-2xl text-purple-600 dark:text-purple-400"></i>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Customer Care</h3>
-                <p class="text-gray-600 dark:text-gray-300">Personalized service and support whenever you need it, however you prefer.</p>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Clear Support</h3>
+                <p class="text-gray-600 dark:text-gray-300">Users can submit questions, account issues, or concerns through the contact form.</p>
             </div>
 
             <div class="text-center group">
                 <div class="w-16 h-16 bg-orange-100 dark:bg-orange-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
                     <i class="fa-solid fa-users text-2xl text-orange-600 dark:text-orange-400"></i>
                 </div>
-                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Community</h3>
-                <p class="text-gray-600 dark:text-gray-300">Supporting local communities and contributing to economic growth.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- History Section -->
-<section class="py-16 bg-white dark:bg-gray-900">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
-            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white mb-4">
-                Our Journey
-            </h2>
-            <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-                From humble beginnings to becoming a trusted financial institution
-            </p>
-        </div>
-
-        <div class="space-y-8">
-            <div class="flex flex-col md:flex-row items-center gap-8">
-                <div class="md:w-1/3">
-                    <div class="bg-primary-100 dark:bg-primary-900/30 rounded-2xl p-6 text-center">
-                        <div class="text-3xl font-bold text-primary-600 dark:text-primary-400 mb-2">1985</div>
-                        <div class="text-gray-900 dark:text-white font-semibold">Founded</div>
-                    </div>
-                </div>
-                <div class="md:w-2/3">
-                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">The Beginning</h3>
-                    <p class="text-gray-600 dark:text-gray-300">{{ $settings->site_name }} was founded with a simple mission: to provide honest, reliable banking services to our local community.</p>
-                </div>
-            </div>
-
-            <div class="flex flex-col md:flex-row-reverse items-center gap-8">
-                <div class="md:w-1/3">
-                    <div class="bg-teal-100 dark:bg-teal-900/30 rounded-2xl p-6 text-center">
-                        <div class="text-3xl font-bold text-teal-600 dark:text-teal-400 mb-2">2005</div>
-                        <div class="text-gray-900 dark:text-white font-semibold">Digital Era</div>
-                    </div>
-                </div>
-                <div class="md:w-2/3 text-right">
-                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Online Banking Launch</h3>
-                    <p class="text-gray-600 dark:text-gray-300">We embraced the digital revolution, launching our first online banking platform to serve customers 24/7.</p>
-                </div>
-            </div>
-
-            <div class="flex flex-col md:flex-row items-center gap-8">
-                <div class="md:w-1/3">
-                    <div class="bg-purple-100 dark:bg-purple-900/30 rounded-2xl p-6 text-center">
-                        <div class="text-3xl font-bold text-purple-600 dark:text-purple-400 mb-2">2015</div>
-                        <div class="text-gray-900 dark:text-white font-semibold">Mobile First</div>
-                    </div>
-                </div>
-                <div class="md:w-2/3">
-                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Mobile Banking Revolution</h3>
-                    <p class="text-gray-600 dark:text-gray-300">Launched our award-winning mobile app, making banking accessible anywhere, anytime.</p>
-                </div>
-            </div>
-
-            <div class="flex flex-col md:flex-row-reverse items-center gap-8">
-                <div class="md:w-1/3">
-                    <div class="bg-orange-100 dark:bg-orange-900/30 rounded-2xl p-6 text-center">
-                        <div class="text-3xl font-bold text-orange-600 dark:text-orange-400 mb-2">Today</div>
-                        <div class="text-gray-900 dark:text-white font-semibold">Innovation</div>
-                    </div>
-                </div>
-                <div class="md:w-2/3 text-right">
-                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Leading the Future</h3>
-                    <p class="text-gray-600 dark:text-gray-300">Continuing to innovate with AI-powered services, advanced security, and sustainable banking practices.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Stats Section -->
-<section class="py-16 bg-primary-600 dark:bg-primary-700">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
-            <h2 class="text-3xl lg:text-4xl font-bold text-white mb-4">
-                By the Numbers
-            </h2>
-            <p class="text-xl text-primary-100">
-                Our growth reflects the trust our customers place in us
-            </p>
-        </div>
-
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
-            <div class="text-center">
-                <div class="text-4xl lg:text-5xl font-bold text-white mb-2">50K+</div>
-                <div class="text-primary-100">Active Customers</div>
-            </div>
-            <div class="text-center">
-                <div class="text-4xl lg:text-5xl font-bold text-white mb-2">$2.5B</div>
-                <div class="text-primary-100">Assets Under Management</div>
-            </div>
-            <div class="text-center">
-                <div class="text-4xl lg:text-5xl font-bold text-white mb-2">25</div>
-                <div class="text-primary-100">Branch Locations</div>
-            </div>
-            <div class="text-center">
-                <div class="text-4xl lg:text-5xl font-bold text-white mb-2">99.9%</div>
-                <div class="text-primary-100">Uptime Guarantee</div>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Privacy</h3>
+                <p class="text-gray-600 dark:text-gray-300">Personal information should be handled according to the published privacy policy and applicable law.</p>
             </div>
         </div>
     </div>
@@ -216,7 +115,7 @@
             Ready to Join Our Family?
         </h2>
         <p class="text-xl text-gray-600 dark:text-gray-300 mb-8">
-            Experience the difference of banking with a trusted partner who puts your financial success first.
+            Review account terms carefully and contact us if you have questions before opening or using a service.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="{{ route('register') }}" class="inline-flex items-center px-8 py-4 bg-primary-600 hover:bg-primary-700 text-white font-bold rounded-2xl transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
