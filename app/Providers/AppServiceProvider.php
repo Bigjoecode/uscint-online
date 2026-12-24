@@ -11,6 +11,7 @@ use App\Models\Settings;
 use App\Models\SettingsCont;
 use App\Models\TermsPrivacy;
 use Illuminate\Pagination\Paginator;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Storage as FacadesStorage;
 use Illuminate\Support\ServiceProvider;
@@ -48,9 +49,9 @@ class AppServiceProvider extends ServiceProvider
         Paginator::useBootstrap();
 
         // Sharing settings with all view
-        $settings = Settings::where('id', '1')->first();
-        $terms =  TermsPrivacy::find(1);
-        $moreset =  SettingsCont::find(1);
+        $settings = Schema::hasTable('settings') ? Settings::where('id', '1')->first() : null;
+        $terms = Schema::hasTable('terms_privacies') ? TermsPrivacy::find(1) : null;
+        $moreset = Schema::hasTable('settings_conts') ? SettingsCont::find(1) : null;
 
         View::share('settings', $settings);
         View::share('terms', $terms);

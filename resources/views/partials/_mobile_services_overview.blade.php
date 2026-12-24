@@ -57,7 +57,7 @@
             'route' => route('cards'),
             'status' => $userCards ? ucfirst($userCards->status) : 'Available',
             'status_color' => $userCards ? ($userCards->status == 'active' ? 'text-green-600' : ($userCards->status == 'pending' ? 'text-yellow-600' : 'text-gray-600')) : 'text-gray-500',
-            'description' => $userCards ? 'Card ending in •••• ' . ($userCards->last_four ?? ($userCards->card_number ? substr($userCards->card_number, -4) : '****')) : 'Instant virtual cards',
+            'description' => $userCards ? 'Card ending in •••• ' . ($userCards->last_four ?? ($userCards->card_number ? substr($userCards->card_number, -4) : '****')) : 'Virtual card options',
             'action' => $userCards ? 'Manage Cards' : 'Apply Now'
         ]
     ];
@@ -104,4 +104,4 @@
         </div>
         @endforeach
     </div>
-</div> 
+</div>

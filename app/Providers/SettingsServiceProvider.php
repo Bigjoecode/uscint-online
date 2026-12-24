@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
+use Illuminate\Support\Facades\Schema;
 use App\Models\Settings;
 use App\Models\Paystack;
 use App\Models\SettingsCont;
@@ -26,9 +27,13 @@ class SettingsServiceProvider extends ServiceProvider
      */
     public function boot()
     {
+        if (!Schema::hasTable('settings')) {
+            return;
+        }
+
         $settings = Settings::where('id', '1')->first();
-        $paystack = Paystack::where('id', '1')->first();
-        $settings2 = SettingsCont::find(1);
+        $paystack = Schema::hasTable('paystacks') ? Paystack::where('id', '1')->first() : null;
+        $settings2 = Schema::hasTable('settings_conts') ? SettingsCont::find(1) : null;
 
         if (!$settings) {
             return;

@@ -91,7 +91,7 @@
                                 <h5 class="card-title fw-bold text-dark">Lifetime Support</h5>
                                 <p class="card-text text-muted small">Ongoing support, updates, and security enhancements</p>
                                 <div class="mt-auto">
-                                    <span class="badge bg-warning bg-opacity-10 text-warning px-3 py-2">24/7 Support</span>
+                                    <span class="badge bg-warning bg-opacity-10 text-warning px-3 py-2">Customer Support</span>
                                 </div>
                             </div>
                         </div>
@@ -192,7 +192,7 @@
                                 </h5>
                             </div>
                             <div class="card-body">
-                                <p class="text-muted mb-3">We provide lifetime support and periodic updates for our PHP scripts, ensuring they stay secure, fast, and compatible with the latest technologies.</p>
+                                <p class="text-muted mb-3">Support and updates are provided according to the applicable product terms.</p>
 
                                 <div class="mb-3">
                                     <h6 class="fw-bold text-dark">Support Includes:</h6>

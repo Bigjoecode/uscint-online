@@ -139,7 +139,7 @@
         <div class="card-body">
             <h5 class="text-white">Need Help!</h5>
             <p class="mb-4 text-white">
-                Contact our 24/7 customer support center
+                Contact customer support
             </p>
             <a href="{{ route('support') }}" class="btn btn-sm btn-block btn-white rounded-pill">Contact Us</a>
         </div>

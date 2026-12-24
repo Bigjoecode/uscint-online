@@ -116,7 +116,7 @@
                 </div>
                 <h3 class="text-sm font-semibold text-primary-900 dark:text-primary-100 mb-1">No active cards</h3>
                 <p class="text-xs text-primary-700 dark:text-primary-300 mb-3 max-w-xs">
-                    Apply for a virtual card to get started with secure online payments.
+                    Apply for a virtual card for online payments.
                 </p>
                 <a href="{{ route('cards.apply') }}" class="inline-flex items-center px-3 py-1.5 bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 text-white text-xs font-medium rounded-lg shadow-sm transition-all duration-200 transform hover:scale-105">
                     <i class="fa-solid fa-plus text-xs mr-1.5"></i>

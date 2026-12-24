@@ -52,8 +52,8 @@
                          class="w-full h-full object-cover">
                 </div>
                 <div class="absolute -bottom-6 -right-6 bg-primary-600 text-white p-6 rounded-2xl shadow-xl">
-                    <div class="text-lg font-bold">Geneva, Switzerland</div>
-                    <div class="text-sm">Esplanade de Pont-Rouge 9A</div>
+                    <div class="text-lg font-bold">Online Services</div>
+                    <div class="text-sm">Account access and support</div>
                 </div>
             </div>
         </div>
@@ -129,4 +129,4 @@
         </div>
     </div>
 </section>
-@endsection 
+@endsection

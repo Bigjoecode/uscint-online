@@ -48,7 +48,7 @@
                     </div>
                     <div>
                         <h3 class="text-sm font-semibold">Secure Platform</h3>
-                        <p class="text-xs text-white/70">Bank-grade security</p>
+                        <p class="text-xs text-white/70">Account security settings</p>
                     </div>
                 </div>
                 <div class="group flex items-center space-x-3 p-3 rounded-xl bg-white/10 backdrop-blur-sm border border-white/20 hover:bg-white/15 transition-all duration-300">
@@ -57,7 +57,7 @@
                     </div>
                     <div>
                         <h3 class="text-sm font-semibold">Fast Transfers</h3>
-                        <p class="text-xs text-white/70">Instant payments</p>
+                        <p class="text-xs text-white/70">Payment options</p>
                     </div>
                 </div>
                 <div class="group flex items-center space-x-3 p-3 rounded-xl bg-white/10 backdrop-blur-sm border border-white/20 hover:bg-white/15 transition-all duration-300">
@@ -65,7 +65,7 @@
                         <i class="fas fa-clock text-sm"></i>
                     </div>
                     <div>
-                        <h3 class="text-sm font-semibold">24/7 Access</h3>
+                        <h3 class="text-sm font-semibold">Account Access</h3>
                         <p class="text-xs text-white/70">Always available</p>
                     </div>
                 </div>

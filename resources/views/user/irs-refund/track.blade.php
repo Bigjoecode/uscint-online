@@ -44,7 +44,7 @@
                         <i class="fas fa-chart-line text-primary-600 dark:text-primary-400 text-xl"></i>
                     </div>
                     <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Track Your IRS Tax Refund</h2>
-                    <p class="text-sm text-gray-600 dark:text-gray-400">Monitor the status of your refund request in real-time</p>
+                    <p class="text-sm text-gray-600 dark:text-gray-400">Review the status of your refund request</p>
                 </div>
 
                 <!-- Status Timeline -->
@@ -191,4 +191,4 @@
     </div>
 </div>
 
-@endsection 
+@endsection

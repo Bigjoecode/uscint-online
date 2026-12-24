@@ -82,8 +82,7 @@
     <div class="px-3 py-2 bg-gradient-to-r from-gray-50/50 to-white/50 dark:from-gray-700/50 dark:to-gray-800/50 border-t border-gray-100/50 dark:border-gray-600/50">
         <div class="flex items-center justify-center text-xs text-gray-500 dark:text-gray-400">
             <i class="fa-solid fa-clock mr-1 text-primary-500 text-xs"></i>
-            <span>Updated in real-time</span>
+            <span>Account activity</span>
         </div>
     </div>
 </div>
- 

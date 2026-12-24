@@ -100,11 +100,11 @@
                             <div class="prose prose-sm max-w-none text-gray-600 dark:text-gray-400 mb-4 text-sm">
                                 <p class="mb-2"><strong class="text-gray-900 dark:text-white">Dear {{Auth::user()->name}} {{Auth::user()->lastname}} {{Auth::user()->middlename}},</strong></p>
                                 
-                                <p>Welcome Onboard! {{$settings->site_name}} is the market's most innovative and fastest-growing company in the financial industry. We look forward to working with you to help you get the most out of our financial services and realize your banking goals.</p>
+                                <p>Welcome to {{$settings->site_name}}. Review the account information and available services below, and contact us if you have questions.</p>
                                 
-                                <p>Here at {{$settings->site_name}}, we are committed to providing a wide variety of savings, investment, and loan products, all designed to meet your specific needs. Our services are being used by over two million customers around the world.</p>
+                                <p>Available account services and product terms are shown in your account and on this website.</p>
                                 
-                                <p>Our excellent customer support team is available 24/7 to help you with any questions. You can contact them at: <a href="mailto:{{$settings->contact_email}}" class="text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300">{{$settings->contact_email}}</a>.</p>
+                                <p>For questions, contact us at: <a href="mailto:{{$settings->contact_email}}" class="text-primary-600 dark:text-primary-400 hover:text-primary-700 dark:hover:text-primary-300">{{$settings->contact_email}}</a>.</p>
                                 
                                 <p>We need a little more information to complete your registration, including completing the AML/KYC form. Please review our terms and conditions below before proceeding.</p>
                             </div>
@@ -141,7 +141,7 @@
                                     <li>If any of your accounts is a joint account, these conditions apply to all of you together and any of you separately. If more than one of you uses our online service you must each choose your own username, password and additional security details.</li>
                                     <li>By registering to use our online service, you accept these conditions and agree that we may communicate with you by e-mail or through our website.</li>
                                     <li>When you use our online service you must follow the instructions we give you from time to time. You are responsible for ensuring that your computer, software and other equipment are capable of being used with our online service.</li>
-                                    <li>Our online sites are secure. Disconnection from the Internet or leaving these sites will not automatically log you off. You must always use the log off facility when you are finished and never leave your machine unattended while you are logged in. As a security measure, if you have not used the sites for more than a specified period of time we will ask you to log in again.</li>
+                                    <li>Disconnection from the Internet or leaving these sites will not automatically log you off. Use the log off facility when you are finished and do not leave your machine unattended while you are logged in. If you have not used the sites for a specified period, we may ask you to log in again.</li>
                                 </ol>
                                 
                                 <h4 class="font-semibold text-gray-900 dark:text-white mt-4 mb-2">3. WHAT RULES APPLY TO SECURITY?</h4>
@@ -155,7 +155,7 @@
                                 
                                 <h4 class="font-semibold text-gray-900 dark:text-white mt-4 mb-2">4. WHAT IS THE EXTENT OF YOUR LIABILITY?</h4>
                                 <ol class="list-alpha pl-6 mb-4 space-y-2">
-                                    <li>If you are a victim of online fraud, we guarantee that you won't lose any money on your accounts and will always be reimbursed in full.</li>
+                                    <li>If you suspect online fraud or unauthorized account activity, contact us promptly using the contact details on this website.</li>
                                     <li>Unless you are a victim of fraud you are responsible for all instructions and other information sent using your username, password or additional security details.</li>
                                     <li>You will not be held responsible for any instructions or information sent after you have told us that someone knows your password or additional security details and has used any of them to access our online service.</li>
                                     <li>{{$settings->site_name}} does not accept responsibility for any loss you or anybody else may suffer because any instructions or information you sent us are sent in error, fail to reach us or are distorted unless you have been the victim of fraud.</li>
@@ -203,7 +203,7 @@
                     </div>
                     <div class="flex-grow text-center md:text-left">
                         <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-1">Need help with verification?</h3>
-                        <p class="text-gray-600 dark:text-gray-400 text-sm">Our support team is available 24/7 to assist you with the verification process. Reach out with any questions.</p>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm">Contact us if you have questions about the verification process.</p>
                     </div>
                     <div class="flex-shrink-0">
                         <a href="{{ route('support') }}" class="inline-flex items-center justify-center px-4 py-2 border border-primary-600 dark:border-primary-500 rounded-lg shadow-sm text-sm font-medium text-primary-600 dark:text-primary-400 bg-white/80 dark:bg-gray-700/80 backdrop-blur-sm hover:bg-primary-50 dark:hover:bg-primary-900/20 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 transition-colors duration-200">

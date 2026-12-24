@@ -44,10 +44,10 @@
                                 </div>
                                 <div>
                                     <h4 class="font-bold text-gray-900 dark:text-white mb-0.5 group-hover:text-primary-700 dark:group-hover:text-primary-300 transition-colors duration-300 text-sm">Local Transfer</h4>
-                                    <p class="text-xs text-gray-600 dark:text-gray-400 mb-1">Send money to local accounts instantly</p>
+                                    <p class="text-xs text-gray-600 dark:text-gray-400 mb-1">Send money to a local account</p>
                                     <div class="flex items-center">
                                         <div class="px-1.5 py-0.5 bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 rounded-md text-xs font-semibold mr-1">
-                                            <i class="fa-solid fa-bolt mr-1"></i>Instant
+                                            <i class="fa-solid fa-bolt mr-1"></i>Transfer
                                         </div>
                                         <div class="px-1.5 py-0.5 bg-primary-100 dark:bg-primary-900/30 text-primary-700 dark:text-primary-400 rounded-md text-xs font-semibold">
                                             <i class="fa-solid fa-gift mr-1"></i>0% Fee
@@ -96,7 +96,7 @@
                     <i class="fa-solid fa-info text-white text-xs"></i>
                 </div>
                 <div>
-                    <p class="text-xs text-gray-700 dark:text-gray-300 font-medium">All transfers are protected by bank-grade encryption and require verification for your security.</p>
+                    <p class="text-xs text-gray-700 dark:text-gray-300 font-medium">Review transfer details before submitting. Some transfers may require additional verification.</p>
                 </div>
             </div>
             <div class="flex justify-end">

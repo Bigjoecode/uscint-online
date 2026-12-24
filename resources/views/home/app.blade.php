@@ -3,7 +3,7 @@
 @section('title', 'Apps')
 
 @section('content')
-<!-- Mobile App Hero Section -->
+<!-- Mobile Account Access Section -->
 <section class="relative py-16 lg:py-20 bg-gradient-to-br from-slate-900 via-primary-900 to-gray-900 dark:from-gray-900 dark:via-primary-900 dark:to-black overflow-hidden">
     <div class="absolute inset-0">
         <div class="absolute inset-0 opacity-10">
@@ -18,10 +18,10 @@
             <div>
                 <div class="inline-flex items-center px-4 py-2 bg-white/10 backdrop-blur-sm text-white/90 rounded-full text-sm font-semibold mb-6 border border-white/20">
                     <i class="fa-solid fa-mobile-alt mr-2"></i>
-                    Mobile Banking
+                    Online Account Access
                 </div>
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-                    Banking Made Mobile
+                    Account Access on Mobile
                 </h1>
                 <p class="text-xl text-gray-300 mb-8">
                     Access your account through a responsive website designed for desktop and mobile browsers.
@@ -39,7 +39,7 @@
             <div class="relative">
                 <div class="relative z-10">
                     <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
-                         alt="Mobile banking app interface" 
+                         alt="Person using a mobile device"
                          class="w-full max-w-md mx-auto rounded-3xl shadow-2xl">
                 </div>
                 <div class="absolute inset-0 bg-gradient-to-r from-primary-500/20 to-purple-500/20 rounded-3xl blur-2xl"></div>
@@ -56,7 +56,7 @@
                 Powerful Features at Your Fingertips
             </h2>
             <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-                Everything you need to manage your finances, all in one convenient mobile app
+                Review the account tools available through the online platform
             </p>
         </div>
 
@@ -71,7 +71,7 @@
                     View all your accounts, balances, and recent transactions in one place.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Real-time balance updates</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Account balances</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Transaction history</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Account statements</li>
                 </ul>
@@ -84,11 +84,10 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Send Money</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Transfer money instantly to friends, family, or between your accounts.
+                    Review available transfer options in your account.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Instant transfers</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Zelle integration</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Transfer requests</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>International wire transfers</li>
                 </ul>
             </div>
@@ -116,11 +115,10 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Mobile Deposit</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Deposit checks instantly by taking a photo with your phone.
+                    Review deposit options available for your account.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Photo check deposit</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Instant availability</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Deposit options</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Deposit limits disclosed by account type</li>
                 </ul>
             </div>
@@ -132,10 +130,10 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Card Controls</h3>
                 <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Manage your debit and credit cards with advanced security features.
+                    Review the card options available for your account.
                 </p>
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Lock/unlock cards instantly</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Card management options</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Set spending limits</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Transaction alerts</li>
                 </ul>
@@ -164,11 +162,11 @@
 <section class="py-16 bg-gray-50 dark:bg-gray-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-12">
-            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white mb-4">
-                Bank-Level Security
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+                    Account Information
             </h2>
             <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-                Your security is our priority with advanced protection features built into every aspect of our app
+                Review account activity and manage available account settings from one place
             </p>
         </div>
 
@@ -185,16 +183,16 @@
                 <div class="w-16 h-16 bg-primary-100 dark:bg-primary-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4">
                     <i class="fa-solid fa-shield-halved text-2xl text-primary-600 dark:text-primary-400"></i>
                 </div>
-                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">256-bit Encryption</h3>
-                <p class="text-gray-600 dark:text-gray-300">Military-grade encryption protects all your data</p>
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Account Settings</h3>
+                <p class="text-gray-600 dark:text-gray-300">Review the account settings available to you</p>
             </div>
 
             <div class="text-center">
                 <div class="w-16 h-16 bg-primary-100 dark:bg-primary-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4">
                     <i class="fa-solid fa-bell text-2xl text-primary-600 dark:text-primary-400"></i>
                 </div>
-                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Real-time Alerts</h3>
-                <p class="text-gray-600 dark:text-gray-300">Instant notifications for all account activity</p>
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Account Notifications</h3>
+                <p class="text-gray-600 dark:text-gray-300">View notifications available for your account</p>
             </div>
 
             <div class="text-center">
@@ -268,4 +266,4 @@
         </div>
     </div>
 </section>
-@endsection 
+@endsection

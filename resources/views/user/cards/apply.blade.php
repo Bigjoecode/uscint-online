@@ -25,7 +25,7 @@
                     </div>
                     <div>
                         <h1 class="text-3xl font-bold text-gray-900 dark:text-white">Apply for Virtual Card</h1>
-                        <p class="text-gray-600 dark:text-gray-400">Get instant access to a virtual card for online payments</p>
+                        <p class="text-gray-600 dark:text-gray-400">Apply for a virtual card for online payments</p>
                     </div>
                 </div>
                 <a href="{{ route('cards') }}" class="inline-flex items-center px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-xl shadow-sm text-sm font-medium text-gray-700 dark:text-gray-300 bg-white/70 dark:bg-gray-700/70 backdrop-blur-sm hover:bg-gray-50 dark:hover:bg-gray-600/70 transition-all duration-300">
@@ -84,7 +84,7 @@
                     <div class="flex flex-col md:flex-row md:items-center md:justify-between">
                         <div>
                             <h2 class="text-xl lg:text-2xl font-bold mb-2">Apply for a Virtual Card</h2>
-                            <p class="text-white/90 text-sm">Get instant access to a virtual card for online payments and subscriptions</p>
+                            <p class="text-white/90 text-sm">Apply for a virtual card for online payments and subscriptions</p>
                         </div>
                         <div class="hidden md:block">
                             <i class="fas fa-credit-card text-white/75 text-4xl"></i>
@@ -337,7 +337,7 @@
                     </div>
                     <h3 class="text-sm font-semibold text-gray-900 dark:text-white">Secure</h3>
                 </div>
-                <p class="text-xs text-gray-600 dark:text-gray-400">Bank-level security with real-time fraud monitoring and instant notifications.</p>
+                <p class="text-xs text-gray-600 dark:text-gray-400">Review card activity and available card settings.</p>
             </div>
             
             <div class="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm rounded-xl border border-gray-200/50 dark:border-gray-700/50 p-4">
@@ -345,9 +345,9 @@
                     <div class="w-8 h-8 rounded-lg bg-gradient-to-r from-blue-500 to-blue-600 flex items-center justify-center">
                         <i class="fas fa-bolt text-white text-sm"></i>
                     </div>
-                    <h3 class="text-sm font-semibold text-gray-900 dark:text-white">Instant</h3>
+                    <h3 class="text-sm font-semibold text-gray-900 dark:text-white">After Approval</h3>
                 </div>
-                <p class="text-xs text-gray-600 dark:text-gray-400">Get your virtual card instantly after approval. Start using it for online purchases immediately.</p>
+                <p class="text-xs text-gray-600 dark:text-gray-400">Availability and use are subject to approval and account terms.</p>
             </div>
             
             <div class="bg-white/70 dark:bg-gray-800/70 backdrop-blur-sm rounded-xl border border-gray-200/50 dark:border-gray-700/50 p-4">
@@ -357,7 +357,7 @@
                     </div>
                     <h3 class="text-sm font-semibold text-gray-900 dark:text-white">Control</h3>
                 </div>
-                <p class="text-xs text-gray-600 dark:text-gray-400">Set spending limits, freeze cards instantly, and monitor all transactions in real-time.</p>
+                <p class="text-xs text-gray-600 dark:text-gray-400">Review available spending controls and transaction details.</p>
             </div>
         </div>
     </div>

@@ -125,7 +125,7 @@
                                         <i class="fas fa-bolt text-white text-sm"></i>
                                     </div>
                                     <div>
-                                        <h3 class="text-white text-xs font-semibold">Instant</h3>
+                                        <h3 class="text-white text-xs font-semibold">Virtual Card</h3>
                                         <p class="text-white/80 text-xs">Quick issuance</p>
                                     </div>
                                 </div>
@@ -325,4 +325,4 @@
         </div>
     </div>
 </div>
-@endsection 
+@endsection

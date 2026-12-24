@@ -27,7 +27,7 @@
             <p class="text-xs text-gray-700 dark:text-gray-300 font-medium mb-1">Our expert support team is available</p>
             <div class="flex items-center justify-center text-xs text-primary-700 dark:text-primary-300 font-semibold">
                 <div class="w-1.5 h-1.5 bg-green-500 rounded-full mr-1 animate-pulse"></div>
-                <span>24/7 Live Support</span>
+                <span>Customer Support</span>
             </div>
         </div>
         

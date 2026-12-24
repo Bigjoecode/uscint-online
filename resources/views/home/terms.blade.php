@@ -41,12 +41,7 @@
             <p>These terms are governed by applicable law in the jurisdiction where the service is operated, subject to mandatory consumer protections that cannot be waived.</p>
 
             <h2>10. Contact</h2>
-            <p>For questions about these terms, use the contact form or write to:</p>
-            <address class="not-italic">
-                {{ $settings->site_name }}<br>
-                Esplanade de Pont-Rouge 9A<br>
-                1212 Grand-Lancy (Geneva), Switzerland
-            </address>
+            <p>For questions about these terms, use the contact form.</p>
 
             <p class="text-sm text-gray-600 dark:text-gray-400">Last updated: {{ date('F j, Y') }}</p>
         </div>

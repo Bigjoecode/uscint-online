@@ -240,7 +240,7 @@
                 <i class="fa-solid fa-credit-card text-primary-500 dark:text-primary-400 text-xl"></i>
             </div>
             <h3 class="text-sm font-semibold text-primary-900 dark:text-primary-100 mb-1">No active cards</h3>
-            <p class="text-xs text-primary-700 dark:text-primary-300 mb-4 max-w-xs mx-auto">Apply for a virtual card to get started with secure online payments.</p>
+            <p class="text-xs text-primary-700 dark:text-primary-300 mb-4 max-w-xs mx-auto">Apply for a virtual card for online payments.</p>
             <a href="{{ route('cards.apply') }}" class="inline-flex items-center px-4 py-2 bg-gradient-to-r from-primary-500 to-primary-600 hover:from-primary-600 hover:to-primary-700 text-white text-xs font-medium rounded-xl shadow-lg shadow-primary-500/25 dark:shadow-primary-900/50 transition-all duration-200 transform hover:scale-105">
                 <i class="fa-solid fa-plus text-xs mr-2"></i>
                 Apply for Card

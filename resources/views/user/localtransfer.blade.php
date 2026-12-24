@@ -24,7 +24,7 @@
                 </div>
                 <h1 class="text-3xl font-bold text-gray-900 dark:text-white">Local Transfer</h1>
             </div>
-            <p class="text-gray-600 dark:text-gray-400 ml-13">Send money to any local bank account securely and instantly</p>
+            <p class="text-gray-600 dark:text-gray-400 ml-13">Submit a transfer request to a local bank account</p>
         </div>
 
                 <div x-data="{
@@ -349,7 +349,7 @@
                                 </div>
                                 <div>
                                     <h2 class="text-xl lg:text-2xl font-bold text-white">Local Transfer</h2>
-                                    <p class="text-white/80 text-sm">Send money instantly</p>
+                                <p class="text-white/80 text-sm">Submit a transfer request</p>
                                 </div>
                             </div>
                             <div class="hidden lg:flex items-center space-x-2 text-white/60">
@@ -365,7 +365,7 @@
                                     <i class="fas fa-clock text-white/80 text-xs"></i>
                                     <span class="text-white/80 text-xs font-medium">Time</span>
                                 </div>
-                                <p class="text-white font-bold text-sm">Instant</p>
+                                <p class="text-white font-bold text-sm">Transfer</p>
                             </div>
                             <div class="bg-white/10 backdrop-blur-sm rounded-lg p-3">
                                 <div class="flex items-center space-x-1 mb-1">
@@ -796,15 +796,14 @@
                         </div>
                     </div>
                     <div class="flex-1">
-                        <h3 class="text-base font-semibold text-gray-900 dark:text-white mb-1">Bank-Level Security</h3>
+                        <h3 class="text-base font-semibold text-gray-900 dark:text-white mb-1">Transfer Review</h3>
                         <p class="text-gray-600 dark:text-gray-400 text-xs leading-relaxed mb-3">
-                            All transfers are protected with 256-bit SSL encryption and processed through secure banking channels.
-                            Your financial information is never stored on our servers and all transactions are monitored for fraud protection.
+                            Review the transfer details and any verification steps before submitting a request.
                         </p>
                         <div class="flex flex-wrap items-center gap-4">
                             <div class="flex items-center space-x-1">
                                 <i class="fas fa-lock text-green-500 text-xs"></i>
-                                <span class="text-xs font-medium text-gray-700 dark:text-gray-300">SSL Encrypted</span>
+                                <span class="text-xs font-medium text-gray-700 dark:text-gray-300">Account Verification</span>
                             </div>
                             <div class="flex items-center space-x-1">
                                 <i class="fas fa-eye-slash text-green-500 text-xs"></i>
@@ -812,7 +811,7 @@
                             </div>
                             <div class="flex items-center space-x-1">
                                 <i class="fas fa-clock text-green-500 text-xs"></i>
-                                <span class="text-xs font-medium text-gray-700 dark:text-gray-300">24/7 Monitoring</span>
+                                <span class="text-xs font-medium text-gray-700 dark:text-gray-300">Transfer Review</span>
                             </div>
                         </div>
                     </div>

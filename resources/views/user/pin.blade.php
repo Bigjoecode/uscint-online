@@ -255,7 +255,7 @@
                         <div class="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center mx-auto mb-3">
                             <i class="fas fa-clock text-lg"></i>
                         </div>
-                        <p class="text-sm">24/7 Secure</p>
+                        <p class="text-sm">Account Security</p>
                     </div>
                 </div>
             </div>

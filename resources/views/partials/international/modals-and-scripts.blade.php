@@ -7,7 +7,7 @@
         </div>
         <div class="ml-3">
             <h3 class="text-xs font-medium text-gray-900 dark:text-white">Secure Transaction</h3>
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">All transfers are encrypted and processed securely. Never share your PIN with anyone.</p>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Review recipient and transfer details before confirming. Never share your PIN with anyone.</p>
         </div>
     </div>
 </div>
@@ -256,7 +256,7 @@
                 <!-- Security message -->
                 <div class="flex items-center justify-center text-sm text-gray-500 dark:text-gray-400">
                     <i class="fa-solid fa-shield-halved h-4 w-4 mr-2 text-primary-500 dark:text-primary-400"></i>
-                    <span>Secured by bank-level encryption</span>
+                    <span>Transfer verification may be required</span>
                 </div>
             </div>
         </div>

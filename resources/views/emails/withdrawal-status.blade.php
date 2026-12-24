@@ -181,7 +181,7 @@
         </div>
         <div>
             <h3 style="color: #1E40AF; font-size: 18px; font-weight: 600; margin: 0;">Need Assistance?</h3>
-            <p style="color: #64748B; font-size: 14px; margin: 2px 0 0 0;">Our support team is available 24/7</p>
+            <p style="color: #64748B; font-size: 14px; margin: 2px 0 0 0;">Contact customer support if you need assistance.</p>
         </div>
     </div>
 

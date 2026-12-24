@@ -89,11 +89,10 @@
                             <i class="fa-solid fa-map-marker-alt text-purple-600 dark:text-purple-400"></i>
                         </div>
                         <div>
-                            <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Visit Us</h3>
+                            <h3 class="font-semibold text-gray-900 dark:text-white mb-1">Contact Us</h3>
                             <p class="text-gray-600 dark:text-gray-300">
-                                Esplanade de Pont-Rouge 9A<br>
-                                1212 Grand-Lancy (Geneva)<br>
-                                Switzerland
+                                Use the contact form for account questions,<br>
+                                service inquiries, and reporting concerns.
                             </p>
                         </div>
                     </div>
@@ -117,20 +116,4 @@
     </div>
 </section>
 
-<!-- Location Section -->
-<section class="py-16 bg-gray-50 dark:bg-gray-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-8">
-            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Our Address</h2>
-            <p class="text-gray-600 dark:text-gray-300">Esplanade de Pont-Rouge 9A, 1212 Grand-Lancy (Geneva), Switzerland</p>
-        </div>
-        
-        <div class="bg-gray-300 dark:bg-gray-700 rounded-2xl h-96 flex items-center justify-center">
-            <div class="text-center">
-                <i class="fa-solid fa-map text-4xl text-gray-500 dark:text-gray-400 mb-4"></i>
-                <p class="text-gray-600 dark:text-gray-300">Please contact us before visiting.</p>
-            </div>
-        </div>
-    </div>
-</section>
-@endsection 
+@endsection

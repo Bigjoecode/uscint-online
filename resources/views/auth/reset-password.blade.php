@@ -74,7 +74,7 @@
                         <i class="fas fa-paper-plane text-sm"></i>
                     </div>
                     <div>
-                        <h3 class="text-sm font-semibold">Instant Access</h3>
+                        <h3 class="text-sm font-semibold">Account Access</h3>
                         <p class="text-xs text-white/70">Quick recovery</p>
                     </div>
                 </div>

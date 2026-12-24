@@ -607,7 +607,7 @@
                     </div>
                     <div class="flex-grow text-center md:text-left">
                         <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-1">Need help with verification?</h3>
-                        <p class="text-gray-600 dark:text-gray-400 text-sm">Our support team is available 24/7 to assist you with the verification process. Reach out with any questions.</p>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm">Contact us if you have questions about the verification process.</p>
                     </div>
                     <div class="flex-shrink-0">
                         <a href="{{ route('support') }}" class="inline-flex items-center justify-center px-4 py-2 border border-primary-600 dark:border-primary-500 rounded-lg shadow-sm text-sm font-medium text-primary-600 dark:text-primary-400 bg-white/80 dark:bg-gray-700/80 backdrop-blur-sm hover:bg-primary-50 dark:hover:bg-primary-900/20 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 transition-colors duration-200">

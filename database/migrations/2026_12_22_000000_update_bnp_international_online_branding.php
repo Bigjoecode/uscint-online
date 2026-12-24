@@ -11,10 +11,10 @@ class UpdateBnpInternationalOnlineBranding extends Migration
             ['id' => 1],
             [
                 'site_name' => 'BNP International Online',
-                'site_title' => 'Secure International Banking in Geneva',
-                'description' => 'BNP International Online provides secure, convenient international banking services for personal and business clients from Geneva, Switzerland.',
-                'keywords' => 'BNP International Online, international banking, online banking, personal banking, business banking, Geneva banking, Switzerland banking',
-                'address' => 'Esplanade de Pont-Rouge 9A, 1212 Grand-Lancy (Geneva), Switzerland',
+                'site_address' => 'https://bnpersonalonline.com',
+                'site_title' => 'BNP International Online',
+                'description' => 'BNP International Online provides online account access and related services for personal and business clients.',
+                'keywords' => 'BNP International Online, online account access, personal accounts, business accounts',
             ]
         );
     }

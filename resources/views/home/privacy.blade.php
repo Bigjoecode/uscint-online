@@ -33,12 +33,7 @@
             <p>You may request access, correction, or deletion of information where applicable, subject to legal and account-record requirements. You may also contact us about privacy concerns or objections to processing.</p>
 
             <h2>Contact</h2>
-            <p>For privacy questions or requests, use the contact form or write to:</p>
-            <address class="not-italic">
-                {{ $settings->site_name }}<br>
-                Esplanade de Pont-Rouge 9A<br>
-                1212 Grand-Lancy (Geneva), Switzerland
-            </address>
+            <p>For privacy questions or requests, use the contact form.</p>
 
             <p class="text-sm text-gray-600 dark:text-gray-400">Last updated: {{ date('F j, Y') }}</p>
         </div>

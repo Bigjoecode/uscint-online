@@ -199,7 +199,7 @@
                     <i class="fa-solid fa-bell text-2xl text-primary-600 dark:text-primary-400"></i>
                 </div>
                 <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Account Alerts</h3>
-                <p class="text-gray-600 dark:text-gray-300">Real-time notifications for account activity</p>
+                <p class="text-gray-600 dark:text-gray-300">Notifications for account activity</p>
             </div>
 
             <div class="text-center">
@@ -234,4 +234,4 @@
         </div>
     </div>
 </section>
-@endsection 
+@endsection

@@ -612,7 +612,7 @@ transition: 0.6s;
                   <div class="inner_text padding-default trade-commodities-cont-full-div-padding">
                       <ul style="padding-left: 0px;margin-left:0px!important;"><p></p>
                           <li class="list-item-default cs-209-pl-regin-al-level list-item-trade-commodities91">
-<p>Bots are used by traders to take advantage of the cryptocurrency markets that trade 24/7 all over the world.</p>
+<p>Trading bots can place trades according to their configured rules and market conditions.</p>
 </li>
 <div class="padding-15"></div>
 <li class="list-item-default list-item-trade-commodities91">

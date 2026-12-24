@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>{{ $settings->site_name }} | @yield('title')</title>
-    <meta name="description" content="{{ $settings->description ?? 'Secure international banking services for personal and business clients from Geneva, Switzerland.' }}" />
+  <meta name="description" content="{{ $settings->description ?? 'Online account access and related services for personal and business clients.' }}" />
     <link rel="shortcut icon" href="{{ asset('storage/app/public/' . $settings->favicon) }}" />
     
     
@@ -532,7 +532,7 @@
                 
                 <!-- Enhanced text with effects -->
                 <div class="text">{{ $settings->site_name }}</div>
-                <div class="subtitle">Secure Banking Platform</div>
+                <div class="subtitle">Online Account Platform</div>
             </div>
         </div>
     </div>

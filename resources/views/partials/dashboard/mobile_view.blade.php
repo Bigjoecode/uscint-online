@@ -729,7 +729,7 @@
                             <div class="w-8 h-8 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center mx-auto mb-1">
                                 <i class="fa-solid fa-clock text-green-600 dark:text-green-400 text-xs"></i>
                             </div>
-                            <p class="text-xs text-gray-600 dark:text-gray-300 font-medium">24/7</p>
+                            <p class="text-xs text-gray-600 dark:text-gray-300 font-medium">Support</p>
                         </div>
                         <div class="text-center">
                             <div class="w-8 h-8 bg-blue-100 dark:bg-blue-900/30 rounded-full flex items-center justify-center mx-auto mb-1">

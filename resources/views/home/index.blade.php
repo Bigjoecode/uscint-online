@@ -53,7 +53,7 @@
                     </div>
                     <div class="flex items-center justify-center text-white bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/20">
                         <i class="fa-solid fa-mobile-alt text-teal-400 mr-3"></i>
-                        <span class="text-sm font-medium">Mobile Banking 24/7</span>
+                        <span class="text-sm font-medium">Online Account Access</span>
                     </div>
                     <div class="flex items-center justify-center text-white bg-white/10 backdrop-blur-sm rounded-xl p-3 border border-white/20">
                         <i class="fa-solid fa-headset text-purple-400 mr-3"></i>
@@ -85,9 +85,9 @@
                 <div class="bg-primary-600 hover:bg-primary-700 transition-all duration-300 rounded-2xl p-6 text-white shadow-2xl hover:shadow-primary-600/30 hover:-translate-y-2 group">
                     <div class="flex items-center justify-between">
                         <div>
-                            <p class="text-primary-100 text-sm font-medium mb-1">OFFICE LOCATION</p>
-                            <p class="text-lg font-bold">Grand-Lancy, Geneva</p>
-                            <p class="text-sm text-primary-100">Switzerland</p>
+                            <p class="text-primary-100 text-sm font-medium mb-1">ONLINE SERVICES</p>
+                            <p class="text-lg font-bold">Account Access</p>
+                            <p class="text-sm text-primary-100">Available through this website</p>
                         </div>
                         <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
                             <i class="fa-solid fa-university text-xl"></i>
@@ -101,7 +101,7 @@
                         <div>
                             <p class="text-teal-100 text-sm font-medium mb-1">DIGITAL BANKING</p>
                             <p class="text-lg font-bold">Online Account Access</p>
-                            <p class="text-sm text-teal-100">Secure sign-in available</p>
+                            <p class="text-sm text-teal-100">Sign in to your account</p>
                         </div>
                         <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
                             <i class="fa-solid fa-clock text-xl"></i>
@@ -418,13 +418,13 @@
                         <div class="flex-shrink-0 w-6 h-6 bg-green-100 dark:bg-green-900/50 rounded-full flex items-center justify-center">
                             <i class="fa-solid fa-check text-green-600 dark:text-green-400 text-sm"></i>
                         </div>
-                        <span class="text-gray-700 dark:text-gray-300 font-medium">Free online and mobile banking</span>
+                        <span class="text-gray-700 dark:text-gray-300 font-medium">Online account access</span>
                     </div>
                     <div class="flex items-center space-x-3">
                         <div class="flex-shrink-0 w-6 h-6 bg-green-100 dark:bg-green-900/50 rounded-full flex items-center justify-center">
                             <i class="fa-solid fa-check text-green-600 dark:text-green-400 text-sm"></i>
                         </div>
-                        <span class="text-gray-700 dark:text-gray-300 font-medium">24/7 customer support</span>
+                        <span class="text-gray-700 dark:text-gray-300 font-medium">Customer support</span>
                     </div>
                 </div>
                 
@@ -592,7 +592,7 @@
                         </div>
                         <div class="text-left">
                             <h4 class="font-semibold text-white text-sm">Lightning Fast</h4>
-                            <p class="text-primary-100 text-xs">Instant loading & responses</p>
+                            <p class="text-primary-100 text-xs">Online account access</p>
                         </div>
                     </div>
                     
@@ -769,11 +769,10 @@
                 <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900/30 rounded-xl flex items-center justify-center mx-auto lg:mx-0 mb-3">
                     <i class="fa-solid fa-map-marker-alt text-lg text-primary-600 dark:text-primary-400"></i>
                 </div>
-                <h3 class="font-bold text-gray-900 dark:text-white mb-2 text-sm">Visit Us</h3>
+                <h3 class="font-bold text-gray-900 dark:text-white mb-2 text-sm">Contact Us</h3>
                 <p class="text-gray-600 dark:text-gray-300 text-xs">
-                    Esplanade de Pont-Rouge 9A<br>
-                    1212 Grand-Lancy (Geneva)<br>
-                    Switzerland
+                    Use the contact page for<br>
+                    questions and service inquiries.
                 </p>
             </div>
         </div>

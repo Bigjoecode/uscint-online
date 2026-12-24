@@ -40,7 +40,7 @@
             
             <!-- Description -->
             <p class="text-sm mb-8 max-w-md text-center text-white/80 leading-relaxed">
-                Swift and secure money transfers worldwide. Experience banking reimagined.
+                Online account access and transfer options for your account.
             </p>
             
             <!-- Enhanced Features Grid -->
@@ -50,7 +50,7 @@
                         <i class="fas fa-shield-alt text-sm"></i>
                     </div>
                     <div>
-                        <h3 class="text-sm font-semibold">Bank-Grade Security</h3>
+                        <h3 class="text-sm font-semibold">Account Security</h3>
                         <p class="text-xs text-white/70">256-bit encryption</p>
                     </div>
                 </div>
@@ -59,8 +59,8 @@
                         <i class="fas fa-bolt text-sm"></i>
                     </div>
                     <div>
-                        <h3 class="text-sm font-semibold">Instant Transfers</h3>
-                        <p class="text-xs text-white/70">Real-time processing</p>
+                        <h3 class="text-sm font-semibold">Transfer Options</h3>
+                        <p class="text-xs text-white/70">Review available services</p>
                     </div>
                 </div>
                 <div class="group flex items-center space-x-3 p-3 rounded-xl bg-white/10 backdrop-blur-sm border border-white/20 hover:bg-white/15 transition-all duration-300">
@@ -261,7 +261,7 @@
                 </div>
                 <p class="text-xs text-gray-500 dark:text-gray-500 max-w-xs mx-auto leading-relaxed">
                     By signing in, you agree to our Terms of Service and Privacy Policy. 
-                    Your data is protected with bank-grade security.
+                    Use your account security settings and keep your sign-in details private.
                 </p>
             </div>
         </div>

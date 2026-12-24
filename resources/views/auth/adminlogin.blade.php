@@ -69,7 +69,7 @@
                     </div>
                     <div>
                         <h3 class="text-sm font-semibold">Analytics</h3>
-                        <p class="text-xs text-white/70">Real-time insights</p>
+                        <p class="text-xs text-white/70">Account information</p>
                     </div>
                 </div>
                 <div class="group flex items-center space-x-3 p-3 rounded-xl bg-white/10 backdrop-blur-sm border border-white/20 hover:bg-white/15 transition-all duration-300">
@@ -225,7 +225,7 @@
                 </div>
                 <p class="text-xs text-gray-500 dark:text-gray-500 max-w-xs mx-auto leading-relaxed">
                     &copy; {{ date('Y') }} {{ $settings->site_name }}. All Rights Reserved.
-                    Secure Banking Administration Portal.
+                    Administration Portal.
                 </p>
             </div>
         </div>

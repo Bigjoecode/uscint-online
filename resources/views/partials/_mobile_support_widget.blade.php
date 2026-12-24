@@ -9,7 +9,7 @@
         [
             'icon' => 'fa-solid fa-message',
             'title' => 'Live Chat',
-            'description' => 'Get instant help from our team',
+            'description' => 'Contact our team for assistance',
             'action' => 'Start Chat',
             'color' => 'from-blue-500 to-blue-600',
             'bg_color' => 'bg-blue-100 dark:bg-blue-900/30',
@@ -80,7 +80,7 @@
                 <div class="w-6 h-6 bg-primary-500 rounded-lg flex items-center justify-center mr-2">
                     <i class="fa-solid fa-headset text-white text-xs"></i>
                 </div>
-                <h4 class="text-sm font-bold text-primary-900 dark:text-primary-100">24/7 Support</h4>
+                <h4 class="text-sm font-bold text-primary-900 dark:text-primary-100">Customer Support</h4>
             </div>
         </div>
         
@@ -93,7 +93,7 @@
                         <div class="w-8 h-8 bg-primary-100 dark:bg-primary-900/30 rounded-full flex items-center justify-center mx-auto mb-1">
                             <i class="fa-solid fa-clock text-primary-600 dark:text-primary-400 text-xs"></i>
                         </div>
-                        <p class="text-xs text-gray-600 dark:text-gray-300 font-medium">24/7</p>
+                        <p class="text-xs text-gray-600 dark:text-gray-300 font-medium">Contact us</p>
                     </div>
                     <div class="text-center">
                         <div class="w-8 h-8 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center mx-auto mb-1">
@@ -111,4 +111,4 @@
             </div>
         </div>
     </div>
-</div> 
+</div>

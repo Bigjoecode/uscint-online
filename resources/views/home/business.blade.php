@@ -102,7 +102,7 @@
                 <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300">
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Multiple payment methods</li>
                     <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Transaction controls disclosed before use</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Real-time reporting</li>
+                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Account reporting</li>
                 </ul>
             </div>
 
@@ -210,4 +210,4 @@
         </div>
     </div>
 </section>
-@endsection 
+@endsection

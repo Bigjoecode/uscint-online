@@ -7,19 +7,19 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <meta name="robots" content="index, follow">
     <meta name="author" content="{{ $settings->site_name }}">
-    <meta name="keywords" content="{{ $settings->keywords ?? 'international banking, online banking, personal banking, business banking, Geneva Switzerland' }}">
+    <meta name="keywords" content="{{ $settings->keywords ?? 'online account access, personal accounts, business accounts, international services' }}">
     <meta name="apple-mobile-web-app-title" content="{{$settings->site_name}}">
     <meta name="application-name" content="{{$settings->site_name}}">
-    <meta name="description" content="{{ $settings->description ?? 'BNP International Online provides secure, convenient international banking services for personal and business clients from Geneva, Switzerland.' }}">
+    <meta name="description" content="{{ $settings->description ?? 'BNP International Online provides online account access and related services for personal and business clients.' }}">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="{{ $settings->site_name }}">
     <meta property="og:title" content="@yield('title') - {{ $settings->site_name }}">
-    <meta property="og:description" content="{{ $settings->description ?? 'Secure international banking services for personal and business clients from Geneva, Switzerland.' }}">
+    <meta property="og:description" content="{{ $settings->description ?? 'Online account access and related services for personal and business clients.' }}">
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:image" content="{{ asset('storage/app/public/' . $settings->logo) }}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="@yield('title') - {{ $settings->site_name }}">
-    <meta name="twitter:description" content="{{ $settings->description ?? 'Secure international banking services for personal and business clients from Geneva, Switzerland.' }}">
+    <meta name="twitter:description" content="{{ $settings->description ?? 'Online account access and related services for personal and business clients.' }}">
     <meta name="twitter:image" content="{{ asset('storage/app/public/' . $settings->logo) }}">
     <link rel="canonical" href="{{ url()->current() }}">
     <script type="application/ld+json">
@@ -27,17 +27,9 @@
             '@context' => 'https://schema.org',
             '@type' => 'Organization',
             'name' => $settings->site_name,
-            'description' => $settings->description ?? 'Secure international banking services for personal and business clients.',
+            'description' => $settings->description ?? 'Online account access and related services for personal and business clients.',
             'url' => url('/'),
             'logo' => asset('storage/app/public/' . $settings->logo),
-            'address' => [
-                '@type' => 'PostalAddress',
-                'streetAddress' => 'Esplanade de Pont-Rouge 9A',
-                'postalCode' => '1212',
-                'addressLocality' => 'Grand-Lancy',
-                'addressRegion' => 'Geneva',
-                'addressCountry' => 'CH',
-            ],
         ])
     </script>
     <link rel="shortcut icon" href="{{ asset('storage/app/public/' . $settings->favicon) }}">
@@ -569,12 +561,14 @@
                         </div>
                     </div>
                     <p class="text-primary-100 mb-6 text-sm leading-relaxed">
-                        Secure international banking designed around your goals, with modern digital tools, clear guidance, and dedicated support.
+                        Online account access and related services for personal and business clients.
                     </p>
-                    <address class="not-italic text-primary-100 mb-6 text-sm leading-relaxed">
-                        <span class="block font-semibold text-white">{{ $settings->site_name }}</span>
-                        <span class="block">{{ $settings->address ?? 'Esplanade de Pont-Rouge 9A, 1212 Grand-Lancy (Geneva), Switzerland' }}</span>
-                    </address>
+                    @if(!empty($settings->address))
+                        <address class="not-italic text-primary-100 mb-6 text-sm leading-relaxed">
+                            <span class="block font-semibold text-white">{{ $settings->site_name }}</span>
+                            <span class="block">{{ $settings->address }}</span>
+                        </address>
+                    @endif
                     
                 </div>
 
@@ -666,10 +660,10 @@
                         </p>
                         <div class="flex items-center space-x-2 text-primary-200 text-xs">
                             <i class="fa-solid fa-shield-alt text-green-400"></i>
-                            <span>Secure Banking</span>
+                            <span>Account Access</span>
                             <span class="text-primary-400">•</span>
                             <i class="fa-solid fa-lock text-blue-400"></i>
-                            <span>Privacy Protected</span>
+                            <span>Privacy Information</span>
                         </div>
                     </div>
                     <div class="flex flex-wrap justify-center lg:justify-end space-x-6">
