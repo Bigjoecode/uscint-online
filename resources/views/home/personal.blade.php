@@ -122,25 +122,6 @@
                 </a>
             </div>
 
-            <!-- IRA Account -->
-            <div class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-200 dark:border-gray-700 hover:shadow-2xl transition-all duration-300">
-                <div class="w-16 h-16 bg-teal-100 dark:bg-teal-900/30 rounded-2xl flex items-center justify-center mb-6">
-                    <i class="fa-solid fa-umbrella text-2xl text-teal-600 dark:text-teal-400"></i>
-                </div>
-                <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">IRA Accounts</h3>
-                <p class="text-gray-600 dark:text-gray-300 mb-4">
-                    Review retirement account eligibility and applicable tax rules with a qualified adviser.
-                </p>
-                <ul class="space-y-2 text-sm text-gray-600 dark:text-gray-300 mb-6">
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Available account types disclosed before opening</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Tax treatment should be reviewed with a qualified adviser</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Available options disclosed before opening</li>
-                    <li class="flex items-center"><i class="fa-solid fa-check text-green-500 mr-2"></i>Account terms disclosed before opening</li>
-                </ul>
-                <a href="{{ route('register') }}" class="inline-flex items-center text-teal-600 dark:text-teal-400 font-semibold hover:text-teal-700 dark:hover:text-teal-300 transition-colors">
-                    Open Account <i class="fa-solid fa-arrow-right ml-2"></i>
-                </a>
-            </div>
 
             <!-- Youth Account -->
             <div class="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-xl border border-gray-200 dark:border-gray-700 hover:shadow-2xl transition-all duration-300">

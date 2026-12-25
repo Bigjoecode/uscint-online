@@ -608,7 +608,6 @@
                             ],
                             'Services' => [
                                 ['route' => 'loan', 'icon' => 'fa-solid fa-landmark', 'label' => 'Loans'],
-                                ['route' => 'irs-refund', 'icon' => 'fa-solid fa-receipt', 'label' => 'Tax Refund'],
                                 ['route' => 'grant.index', 'icon' => 'fa-solid fa-hand-holding-dollar', 'label' => 'Grants'],
                             ],
                             'Account' => [

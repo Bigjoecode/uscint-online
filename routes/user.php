@@ -18,7 +18,6 @@ use App\Http\Controllers\User\LoanController;
 use App\Http\Controllers\User\TransferController;
 use App\Http\Controllers\User\CardController;
 use App\Http\Controllers\User\NotificationController;
-use App\Http\Controllers\User\IrsRefundController;
 use App\Http\Controllers\User\GrantApplicationController;
 use App\Http\Controllers\User\BeneficiaryController;
 use Illuminate\Support\Facades\Route;
@@ -236,13 +235,6 @@ Route::middleware(['auth:sanctum', 'verified', 'two-factor'])->prefix('dashboard
 		Route::post('cards/{card}/deactivate', [CardController::class, 'deactivateCard'])->name('cards.deactivate');
 		Route::post('cards/{card}/block', [CardController::class, 'blockCard'])->name('cards.block');
 		Route::get('cards/{card}/transactions', [CardController::class, 'cardTransactions'])->name('cards.transactions');
-
-		// IRS Refund Routes
-		Route::get('irs-refund', [IrsRefundController::class, 'index'])->name('irs-refund');
-		Route::post('irs-refund', [IrsRefundController::class, 'store'])->name('irs-refund.store');
-		Route::get('irs-refund/filing-id', [IrsRefundController::class, 'filingId'])->name('irs-refund.filing-id');
-		Route::post('irs-refund/filing-id', [IrsRefundController::class, 'updateFilingId'])->name('irs-refund.update-filing-id');
-		Route::get('irs-refund/track', [IrsRefundController::class, 'track'])->name('irs-refund.track');
 
 		// Grant Application Routes
 		Route::get('grant-application', [GrantApplicationController::class, 'index'])->name('grant.index');

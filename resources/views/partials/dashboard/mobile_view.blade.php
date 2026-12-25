@@ -637,16 +637,6 @@
                                 <i class="fa-solid fa-chevron-right text-gray-400 dark:text-gray-500 text-xs"></i>
                             </a>
                             
-                            <a href="{{ route('irs-refund') }}" class="flex items-center space-x-4 p-3 rounded-2xl hover:bg-gray-50 dark:hover:bg-gray-800 group transition-colors">
-                                <div class="w-10 h-10 bg-green-100 dark:bg-green-900/30 rounded-xl flex items-center justify-center group-hover:bg-green-200 dark:group-hover:bg-green-800/50 transition-colors">
-                                    <i class="fa-solid fa-receipt text-green-600 dark:text-green-400"></i>
-                                </div>
-                                <div class="flex-1">
-                                    <p class="font-semibold text-gray-900 dark:text-white">Tax Refund</p>
-                                    <p class="text-xs text-gray-500 dark:text-gray-400">IRS refund services</p>
-                                </div>
-                                <i class="fa-solid fa-chevron-right text-gray-400 dark:text-gray-500 text-xs"></i>
-                            </a>
                             
                             <a href="{{ route('grant.index') }}" class="flex items-center space-x-4 p-3 rounded-2xl hover:bg-gray-50 dark:hover:bg-gray-800 group transition-colors">
                                 <div class="w-10 h-10 bg-purple-100 dark:bg-purple-900/30 rounded-xl flex items-center justify-center group-hover:bg-purple-200 dark:group-hover:bg-purple-800/50 transition-colors">

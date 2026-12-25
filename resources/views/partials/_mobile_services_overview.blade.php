@@ -8,7 +8,6 @@
     // Get user's latest applications/requests
     $latestLoan = Auth::user()->user_plans()->latest()->first();
     $latestGrant = Auth::user()->grantApplications()->latest()->first();
-    $latestTaxRefund = Auth::user()->irsRefunds()->latest()->first();
     $userCards = Auth::user()->cards()->where('status', 'active')->latest()->first();
     
     $services = [
@@ -35,18 +34,6 @@
             'status_color' => $latestGrant ? ($latestGrant->status == 'processing' ? 'text-yellow-600' : ($latestGrant->status == 'approved' ? 'text-green-600' : ($latestGrant->status == 'disbursed' ? 'text-blue-600' : 'text-red-600'))) : 'text-gray-500',
             'description' => $latestGrant ? 'Amount: ' . Auth::user()->s_curr . number_format($latestGrant->requested_amount ?? 0, 2) : 'No repayment required',
             'action' => $latestGrant ? 'View Status' : 'Apply Now'
-        ],
-        [
-            'name' => 'Tax Refunds',
-            'icon' => 'fa-solid fa-receipt',
-            'color' => 'from-purple-500 to-purple-600',
-            'bg_color' => 'bg-purple-100 dark:bg-purple-900/30',
-            'text_color' => 'text-purple-600 dark:text-purple-400',
-            'route' => route('irs-refund'),
-            'status' => $latestTaxRefund ? ucfirst($latestTaxRefund->status) : 'Available',
-            'status_color' => $latestTaxRefund ? ($latestTaxRefund->status == 'pending' ? 'text-yellow-600' : ($latestTaxRefund->status == 'approved' ? 'text-green-600' : 'text-red-600')) : 'text-gray-500',
-            'description' => $latestTaxRefund ? 'Filing ID: ' . ($latestTaxRefund->filing_id ? 'Submitted' : 'Required') : 'Fast processing',
-            'action' => $latestTaxRefund ? 'Track Status' : 'Apply Now'
         ],
         [
             'name' => 'Virtual Cards',
