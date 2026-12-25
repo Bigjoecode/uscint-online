@@ -23,7 +23,7 @@
     <meta name="twitter:image" content="{{ asset('storage/app/public/' . $settings->logo) }}">
     <link rel="canonical" href="{{ url()->current() }}">
     <script type="application/ld+json">
-        @json([
+        @php($organizationSchema = [
             '@context' => 'https://schema.org',
             '@type' => 'Organization',
             'name' => $settings->site_name,
@@ -31,6 +31,7 @@
             'url' => url('/'),
             'logo' => asset('storage/app/public/' . $settings->logo),
         ])
+        {{ json_encode($organizationSchema, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_AMP | JSON_HEX_QUOT) }}
     </script>
     <link rel="shortcut icon" href="{{ asset('storage/app/public/' . $settings->favicon) }}">
     
