@@ -8,6 +8,10 @@ return new class extends Migration
 {
     public function up()
     {
+        if (Schema::hasColumn('admin_email_logs', 'message')) {
+            return;
+        }
+
         Schema::table('admin_email_logs', function (Blueprint $table) {
             $table->longText('message')->nullable()->after('subject');
         });

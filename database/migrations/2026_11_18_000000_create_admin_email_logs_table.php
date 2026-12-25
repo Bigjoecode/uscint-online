@@ -8,6 +8,10 @@ return new class extends Migration
 {
     public function up()
     {
+        if (Schema::hasTable('admin_email_logs')) {
+            return;
+        }
+
         Schema::create('admin_email_logs', function (Blueprint $table) {
             $table->id();
             $table->foreignId('admin_id')->nullable()->constrained('admins')->nullOnDelete();
